@@ -1,0 +1,92 @@
+{
+  "title": "Privacy — PDF to Audio — Script Review Preview",
+  "description": "What PDF to Audio — Script Review Preview does with the PDF you open, the message you send and your browser. Documents are read on your own device and are not uploaded.",
+  "h1": "Privacy — PDF to Audio — Script Review Preview",
+  "heroText": "This page says what happens to the document you open, the message you send through the contact form, and what the site keeps. The short version: documents stay on your device.",
+  "ctas": [
+    {
+      "label": "Ask for a deletion",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "documents",
+      "title": "Documents you open",
+      "body": "The PDF you drop on the tool page is read inside your browser, not sent to the site. The extracted paragraphs and the audio file exist in that tab and on your own disk.",
+      "items": [
+        {
+          "title": "No upload",
+          "body": "There is no step that sends the file anywhere. The site's servers are not involved in reading your document."
+        },
+        {
+          "title": "No stored copies",
+          "body": "Nothing is written to the site's backend for a document. Close the tab and the extracted text goes with it."
+        },
+        {
+          "title": "On your device",
+          "body": "The page's own speech engine runs inside the tab and the audio file is encoded there too, so the document and the audio never leave your device."
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "Messages you send",
+      "body": "The contact form stores what you type so the owner can reply to you. Nothing else about you is collected, because there are no accounts to create.",
+      "items": [
+        {
+          "title": "What is stored",
+          "body": "The name, reply address and message you enter in the form, kept on the site's backend."
+        },
+        {
+          "title": "Why it is kept",
+          "body": "To answer you, and to fix the problem you reported. It is not used for marketing, and there is no mailing list."
+        },
+        {
+          "title": "How long it is kept",
+          "body": "Until the matter is settled. Ask for deletion through the [contact page](/contact/) at any time."
+        }
+      ]
+    },
+    {
+      "id": "browsers",
+      "title": "Your browser and the libraries the page loads",
+      "body": "The page relies on browser features and on open-source libraries it loads for you. They run in your browser, so they only ever see the document that is already in your browser's memory.",
+      "items": [
+        {
+          "title": "Browser features",
+          "body": "Reading a PDF and turning text into speech are done by code running in your own browser, not by a server on the site's side."
+        },
+        {
+          "title": "Loaded libraries",
+          "body": "Open-source code for reading PDF files and for encoding audio is fetched when the page loads. It runs locally and does not receive your document."
+        }
+      ]
+    },
+    {
+      "id": "no-accounts",
+      "title": "No accounts and no payments",
+      "body": "The tool is free and needs no sign-in and no payment, so the site holds no password, no card details and no billing record for anyone.",
+      "items": [
+        {
+          "title": "What this means for you",
+          "body": "There is no profile to delete, because no profile is created. Your document and your message are the only two things the site ever holds."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy — PDF to Audio — Script Review Preview",
+    "description": "What PDF to Audio — Script Review Preview does with the PDF you open, the message you send and your browser.",
+    "inLanguage": "en",
+    "url": "https://site.example/privacy/"
+  }
+}

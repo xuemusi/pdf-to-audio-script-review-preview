@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/proof-margin.png",
+    "/images/reading-on-the-move.png",
+    "/images/scanned-page.png",
+    "/images/script-desk.png",
+    "/images/vision-manifest.json",
+    "/images/writing-the-message.png",
+    "/images/entities/mark-running-heads.svg",
+    "/images/entities/mark-page-numbers.svg",
+    "/images/entities/mark-footnotes.svg",
+    "/images/entities/a-scan-of-a-printed-page.svg",
+    "/images/entities/a-document-with-an-unusual-font.svg",
+    "/images/entities/a-two-column-article.svg",
+    "/images/entities/a-very-long-document.svg",
+    "/images/entities/a-page-of-images-with-captions.svg",
+    "/images/entities/a-table-inside-the-document.svg",
+    "/images/entities/pdfjs.svg",
+    "/images/entities/piper.svg"
+  ],
+  "missing": []
+}

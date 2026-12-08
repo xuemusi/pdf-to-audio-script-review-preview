@@ -1,0 +1,143 @@
+{
+  "title": "Terms of Use — PDF to Audio — Script Review Preview",
+  "description": "The terms for using PDF to Audio — Script Review Preview: what runs in your browser, what we promise, what we do not, and how to reach the owner.",
+  "h1": "Terms of Use for PDF to Audio — Script Review Preview",
+  "heroText": "These terms cover the free tool, the pages around it, and the audio you make with it. They are written in plain language and read once, not skimmed.",
+  "ctas": [
+    {
+      "label": "Open the free tool",
+      "href": "/read-pdf-aloud/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "about-these-terms",
+      "title": "About these terms",
+      "body": "PDF to Audio — Script Review Preview is an independent site run by its owner, not affiliated with Mozilla or with any other project it uses code from. Read them before you drop a PDF into the page.",
+      "items": [
+        {
+          "title": "What the tool does",
+          "body": "The tool turns a PDF into paragraphs you can edit and reorder, then reads the ones you keep aloud."
+        },
+        {
+          "title": "What you keep",
+          "body": "Your document stays yours. Using the tool transfers no copyright in your file to this site."
+        },
+        {
+          "title": "Cost",
+          "body": "The tool is free, with no account and no payment."
+        }
+      ]
+    },
+    {
+      "id": "your-document",
+      "title": "Your document and your device",
+      "body": "The file you drop is parsed and spoken on your own device. Each paragraph keeps its page attribution, so a line can be traced back to the page it came from. What that means for data is set out in the [Privacy page](/privacy/).",
+      "items": [
+        {
+          "title": "Reading it aloud",
+          "body": "The page's own speech engine runs inside your browser and speaks the paragraphs you keep, so the audio is produced on your device and never sent to a server."
+        }
+      ]
+    },
+    {
+      "id": "open-source-components",
+      "title": "Open-source components",
+      "body": "The page is built on open-source components, and each keeps its own licence.",
+      "table": {
+        "caption": "Open-source components in the page",
+        "columns": [
+          "Component",
+          "What it is",
+          "Licence"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "pdf.js",
+              "PDF parser that splits the file into page-labelled paragraphs",
+              "Apache-2.0"
+            ],
+            "status": "working",
+            "recordKey": "pdfjs",
+            "evidenceRefs": [
+              "ev_005",
+              "ev_036"
+            ],
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://github.com/mozilla/pdf.js"
+          },
+          {
+            "cells": [
+              "lamejs",
+              "MP3 encoder used when you export the audio as MP3",
+              "LGPL-3.0"
+            ],
+            "status": "working",
+            "recordKey": "lamejs",
+            "evidenceRefs": [
+              "ev_006"
+            ],
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://github.com/breezystack/lamejs"
+          }
+        ],
+        "lastCheckedAt": "2026-12-08"
+      }
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "The tool is for reading documents you have the right to read. A short list of what we ask in return.",
+      "items": [
+        {
+          "title": "Your own documents",
+          "body": "Open only PDFs you are entitled to read, and keep your own copy of anything that matters to you."
+        },
+        {
+          "title": "Leave the service alone",
+          "body": "Do not use the site to interfere with it or with other visitors' use of it."
+        },
+        {
+          "title": "No competing service",
+          "body": "Do not use the site as the backend of a service you offer to others."
+        }
+      ]
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The tool is provided as it is, and it is a reading aid rather than a guarantee.",
+      "items": [
+        {
+          "title": "Extraction can miss things",
+          "body": "A scan without a text layer, or a page with a complex layout, may come out garbled, so read the paragraphs before you rely on the audio."
+        },
+        {
+          "title": "Not professional advice",
+          "body": "Nothing on this site is legal, medical or financial advice."
+        },
+        {
+          "title": "Limits of liability",
+          "body": "To the extent the law allows, this site is not responsible for loss arising from your use of the tool or the audio it makes."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-contact",
+      "title": "Changes and contact",
+      "body": "These terms may change as the tool changes, and the version on this page is the one that applies when you use the site. Questions about them go to the owner through the [Contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use — PDF to Audio — Script Review Preview",
+    "url": "https://site.example/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "PDF to Audio — Script Review Preview"
+    }
+  }
+}

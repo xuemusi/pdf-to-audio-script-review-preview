@@ -1,0 +1,292 @@
+/* The site's own chrome: the header bar and the footer, plus the base layer
+ * every page sits on. The page skeleton (the petrol band, the white tool
+ * card, the reading column) lives in app/site.css.
+ *
+ * One palette throughout: petrol #0E5A6B for the brand field, cool grey
+ * #EEF2F3 for the ground, white surfaces, ink #16242B for text. */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #eef2f3;
+  color: #16242b;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #d8e2e5;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.ss-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-height: 66px;
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #16242b;
+  text-decoration: none;
+  flex: 0 0 auto;
+}
+
+.site-brand-mark {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.site-brand-name {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.site-nav {
+  flex: 1 1 auto;
+}
+
+.site-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 2px;
+  color: #2c3d44;
+  font-size: 0.98rem;
+  text-decoration: none;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.site-nav-link:hover {
+  color: #0e5a6b;
+}
+
+.site-nav-link[aria-current="page"] {
+  color: #0e5a6b;
+  font-weight: 600;
+}
+
+.site-nav-group {
+  position: relative;
+}
+
+.site-nav-details {
+  position: relative;
+}
+
+.site-nav-summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.site-nav-summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-nav-drop {
+  position: absolute;
+  left: 0;
+  top: 46px;
+  min-width: 200px;
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #d8e2e5;
+  border-radius: 10px;
+  box-shadow: 0 10px 26px rgba(22, 36, 43, 0.12);
+}
+
+.site-nav-drop-link {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #2c3d44;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.site-nav-drop-link:hover {
+  background: #eef2f3;
+  color: #0e5a6b;
+}
+
+.site-menu {
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.site-menu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #d8e2e5;
+  border-radius: 10px;
+  color: #16242b;
+  background: #ffffff;
+  cursor: pointer;
+  list-style: none;
+}
+
+.site-menu-button::-webkit-details-marker {
+  display: none;
+}
+
+.site-menu-button:hover {
+  background: #eef2f3;
+}
+
+.site-menu-drawer {
+  position: absolute;
+  right: 0;
+  top: 52px;
+  min-width: 230px;
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #d8e2e5;
+  border-radius: 10px;
+  box-shadow: 0 10px 26px rgba(22, 36, 43, 0.12);
+}
+
+.site-menu-link {
+  display: block;
+  padding: 11px 12px;
+  border-radius: 8px;
+  color: #2c3d44;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.site-menu-link:hover {
+  background: #eef2f3;
+  color: #0e5a6b;
+}
+
+.site-menu-link[aria-current="page"] {
+  color: #0e5a6b;
+  font-weight: 600;
+}
+
+/* ── Footer ─────────────────────────────────────────────────────────────── */
+
+.site-footer {
+  background: #0b4756;
+  color: #d7e9ec;
+  margin-top: 0;
+}
+
+.site-footer .ss-container {
+  padding-top: 44px;
+  padding-bottom: 40px;
+}
+
+.site-footer-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 28px 32px;
+}
+
+.site-footer-title {
+  margin: 0 0 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.site-footer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.site-footer-link {
+  display: inline-block;
+  padding: 3px 0;
+  color: #cfe6ea;
+  font-size: 0.94rem;
+  text-decoration: none;
+}
+
+.site-footer-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.site-footer-note {
+  margin: 30px 0 6px;
+  max-width: 72ch;
+  color: #bcd8dd;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.site-footer-small {
+  margin: 0;
+}
+
+.site-footer-top {
+  display: inline-block;
+  padding: 4px 0;
+  color: #ffffff;
+  font-size: 0.88rem;
+  text-decoration: underline;
+}
+
+/* ── Phone ──────────────────────────────────────────────────────────────── */
+
+@media (max-width: 760px) {
+  .ss-container {
+    padding: 0 18px;
+  }
+
+  .site-header-row {
+    gap: 12px;
+    min-height: 60px;
+  }
+
+  .site-nav {
+    display: none;
+  }
+
+  .site-menu {
+    margin-left: auto;
+  }
+}

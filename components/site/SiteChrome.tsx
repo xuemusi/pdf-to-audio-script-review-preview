@@ -7,28 +7,50 @@
 // The header keeps one row on a desktop: the brand at the left, the links
 // grouped close together, the account and plan actions at the right end.
 // Below 720px the links fold into one drawer.
+//
+// The header is a client component so it can read the current path itself
+// (usePathname) and mark the current page with aria-current. A page may pass
+// currentPath explicitly, but it never has to.
+
+"use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor, type UiStrings } from "@/lib/ui-strings";
 
-type NavLink = { label: string; href: string };
-type NavGroup = { label: string; items?: NavLink[]; links?: NavLink[] };
-
-function isCurrent(href: string, path: string): boolean {
-  const normalise = (value: string) => (value.endsWith("/") ? value : `${value}/`);
-  return normalise(href) === normalise(path);
+function normalisePath(value: string): string {
+  const trimmed = (value || "/").trim();
+  const withLeading = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
+  const withoutTrailing = withLeading.replace(/\/+$/, "");
+  return withoutTrailing || "/";
 }
 
-export function SiteHeader({ config, path, t }: { config: SiteConfig; path: string; t?: UiStrings }) {
+function isCurrent(href: string, path: string): boolean {
+  return normalisePath(href) === normalisePath(path);
+}
+
+export type SiteHeaderProps = {
+  config: SiteConfig;
+  /** The page the visitor is on; optional, the header reads it itself. */
+  currentPath?: string;
+  /** Older name for currentPath, kept so any page can pass either. */
+  path?: string;
+  t?: UiStrings;
+};
+
+export function SiteHeader({ config, currentPath, path, t }: SiteHeaderProps) {
   const strings = t ?? uiStringsFor(config.language || "en");
-  const nav: NavLink[] = (config.nav ?? []) as NavLink[];
-  const groups: NavGroup[] = ((config.navGroups ?? []) as NavGroup[]).flatMap((group) => {
-    const items = group.items ?? group.links ?? [];
-    return items.length ? [{ label: group.label, items }] : [];
-  });
-  const more: NavLink[] = (config.navMore ?? []) as NavLink[];
-  const allLinks: NavLink[] = [...nav, ...groups.flatMap((group) => group.items ?? []), ...more];
+  const pathname = usePathname();
+  const active = currentPath ?? path ?? pathname ?? "/";
+  const nav: { label: string; href: string }[] = config.nav ?? [];
+  const groups = config.navGroups ?? [];
+  const more: { label: string; href: string }[] = config.navMore ?? [];
+  const allLinks: { label: string; href: string }[] = [
+    ...nav,
+    ...groups.flatMap((group) => group.items ?? []),
+    ...more,
+  ];
   return (
     <header className="site-header" data-chrome="site">
       <div className="site-header-row ss-container">
@@ -48,7 +70,7 @@ export function SiteHeader({ config, path, t }: { config: SiteConfig; path: stri
                 <Link
                   href={link.href}
                   className="site-nav-link"
-                  aria-current={isCurrent(link.href, path) ? "page" : undefined}
+                  aria-current={isCurrent(link.href, active) ? "page" : undefined}
                 >
                   {link.label}
                 </Link>
@@ -64,7 +86,7 @@ export function SiteHeader({ config, path, t }: { config: SiteConfig; path: stri
                         key={link.href}
                         href={link.href}
                         className="site-nav-drop-link"
-                        aria-current={isCurrent(link.href, path) ? "page" : undefined}
+                        aria-current={isCurrent(link.href, active) ? "page" : undefined}
                       >
                         {link.label}
                       </Link>
@@ -89,7 +111,7 @@ export function SiteHeader({ config, path, t }: { config: SiteConfig; path: stri
                   key={link.href}
                   href={link.href}
                   className="site-menu-link"
-                  aria-current={isCurrent(link.href, path) ? "page" : undefined}
+                  aria-current={isCurrent(link.href, active) ? "page" : undefined}
                 >
                   {link.label}
                 </Link>
@@ -104,7 +126,7 @@ export function SiteHeader({ config, path, t }: { config: SiteConfig; path: stri
 
 export function SiteFooter({ config, t }: { config: SiteConfig; t?: UiStrings }) {
   const strings = t ?? uiStringsFor(config.language || "en");
-  const groups = (config.footerGroups ?? []) as { title: string; links: NavLink[] }[];
+  const groups = config.footerGroups ?? [];
   return (
     <footer className="site-footer" data-chrome="site">
       <div className="ss-container">

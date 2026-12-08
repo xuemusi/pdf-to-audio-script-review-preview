@@ -1,0 +1,235 @@
+{
+  "title": "Read PDF Aloud in Your Browser — PDF to Audio — Script Review Preview",
+  "description": "A free PDF to audio tool: read PDF aloud in your browser, work through the paragraphs the file holds, then download the audio you approved.",
+  "h1": "Read PDF Aloud in Your Browser",
+  "heroText": "Drop a PDF into the page and read PDF aloud in your browser: the file opens as a list of paragraphs you work through, then play the list back and save it as an audio file. The [PDF to Audio — Script Review Preview](/) home page shows the same tool from the start.",
+  "ctas": [
+    {
+      "label": "Choose a PDF to read aloud",
+      "href": "/read-pdf-aloud/",
+      "primary": true
+    },
+    {
+      "label": "See the PDF to MP3 export",
+      "href": "/pdf-to-mp3/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What this page does for you",
+      "body": "Reading a PDF aloud is two jobs: getting the text out in the order a reader expects, and speaking it. This page does both, in one place, on a document you can still change.",
+      "items": [
+        {
+          "title": "The file stays on your device",
+          "body": "The document opens in the browser tab and is split there, without uploading anything to a server. Closing the tab leaves nothing behind; the [privacy page](/privacy/) explains what the site keeps."
+        },
+        {
+          "title": "Nothing to install",
+          "body": "The tool is the page in front of you: a current desktop browser is all you need, there is nothing to download or set up first, and it is free to use."
+        },
+        {
+          "title": "You approve it before you hear it",
+          "body": "The text is read out only from the list you have worked through, so a wrong line never reaches the speaker."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "How to read a PDF aloud",
+      "body": "Six steps, all in the same tab: from opening the file to saving the audio of the paragraphs you kept.",
+      "steps": [
+        {
+          "title": "Open the PDF in the page",
+          "body": "Choose the file from your computer and the text is pulled out page by page and split into paragraphs. Every paragraph keeps its page attribution, the page number it came from, so a line you are unsure about can be found again in the original file straight away. You do not type the text in, and you do not need a second copy of the document."
+        },
+        {
+          "title": "Work through the marks",
+          "body": "Each mark is a suggestion: keeping a paragraph leaves it in the list that gets spoken, removing it takes it out of playback and out of the saved file. The three kinds of line the review marks are in the table below, with what each is worth keeping for."
+        },
+        {
+          "title": "Edit the wording and the order",
+          "body": "Any paragraph can be corrected, and paragraphs can be moved up or down. The reading order you leave is the order that gets spoken, so a line moved to the top of a scene is read at the top of that scene. Fixing a typo here saves hearing it twice."
+        },
+        {
+          "title": "Play the reviewed list",
+          "body": "Press play and the paragraphs are spoken one after another, in one voice. The paragraph being read is marked on screen, so you can follow it in the original file as it goes. Pause, resume or move to another paragraph whenever you want; listening does not change the list."
+        },
+        {
+          "title": "Check the marks against the original",
+          "body": "Before you accept the list, check the marked lines against the file. A title on the first page marked as a running head is a title worth keeping; a line of small print carrying an argument is not furniture. This is the pass that catches what the marks got wrong."
+        },
+        {
+          "title": "Save the audio",
+          "body": "When the list reads the way you want, save it as an audio file from the same page. The [PDF to MP3 page](/pdf-to-mp3/) covers the export step in detail."
+        }
+      ],
+      "table": {
+        "caption": "The three marks the review puts on your document",
+        "columns": [
+          "Mark",
+          "What it is",
+          "What to do with it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Running heads",
+              "The same line repeated at the top of every page",
+              "Remove it; keep the one on the first page if you want the title read out"
+            ],
+            "status": "working",
+            "recordKey": "mark-running-heads",
+            "observedAt": "2026-12-08"
+          },
+          {
+            "cells": [
+              "Page numbers",
+              "A number on its own, at the top or the foot of the page",
+              "Remove it, so no number is read aloud"
+            ],
+            "status": "working",
+            "recordKey": "mark-page-numbers",
+            "observedAt": "2026-12-08"
+          },
+          {
+            "cells": [
+              "Footnote flags",
+              "Small print at the foot of the page",
+              "Remove it, or keep it when the note is part of what you want read"
+            ],
+            "status": "working",
+            "recordKey": "mark-footnotes",
+            "observedAt": "2026-12-08"
+          }
+        ],
+        "lastCheckedAt": "2026-12-08"
+      }
+    },
+    {
+      "id": "use-cases",
+      "title": "What people read aloud this way",
+      "body": "Most people who want to read a PDF aloud want one of a few things: to hear a draft they cannot sit still to read, to check a script, or to carry a long document on the move.",
+      "items": [
+        {
+          "title": "Proofreading by ear",
+          "body": "Hear the draft once and catch what the eye slides over: a doubled word, a wrong name, a figure that does not match the sentence around it."
+        },
+        {
+          "title": "Scripts and dialogue",
+          "body": "Run a scene's lines in the order they are spoken and hear where a line needs a breath, a beat or a rewrite before anyone reads it aloud."
+        },
+        {
+          "title": "Reports and papers",
+          "body": "Listen through a chapter while you walk, and hear the argument without stopping to re-read a dense paragraph on the screen."
+        },
+        {
+          "title": "Notes and handouts",
+          "body": "Open a handout before you travel and turn it into audio for the journey, then play it on the bus with the paragraph list beside you."
+        },
+        {
+          "title": "Long documents, tired eyes",
+          "body": "When reading hurts, hear the document instead and come back to it in pieces rather than in one long sitting."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask",
+      "body": "The five things visitors ask most often before they read a document aloud."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does my PDF open with nothing to read?",
+      "answer": "A file whose pages are only pictures holds no text to split, so there is nothing for the page to turn into paragraphs. Scanned pdfs need a text layer first: scanners and phone cameras can save a searchable PDF, and exporting the original document as text works too. If your file has a text layer and the list is still empty, tell us through the [contact page](/contact/)."
+    },
+    {
+      "question": "Which voice reads it out?",
+      "answer": "The voice comes from the voices installed on your own computer: your system voices, set in the operating system's speech settings. The browser speech synthesis reads out what it finds on the device, and [MDN's guide to speech synthesis](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis) shows how that list is built, so the sound differs between Windows, macOS and Linux."
+    },
+    {
+      "question": "Do I need an account to read a PDF aloud?",
+      "answer": "No. There is no sign-up, no password and no details to enter. You open the page, choose a file and work with it in the tab you are already in, and the tool is there the next time you need it."
+    },
+    {
+      "question": "Why does the list contain fewer paragraphs than I expected?",
+      "answer": "The split follows the text layer of the file. A page holding a header, a number and a picture can give one short paragraph, while a page of continuous text gives several. Text that exists only as an image is not turned into paragraphs, so the count follows what the file actually stores."
+    },
+    {
+      "question": "What audio file do I get?",
+      "answer": "One file for the whole list, in the order you left it. If the browser's MP3 encoder loads, you get an MP3; if it does not, you get a WAV, which is larger but plays anywhere."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Read PDF Aloud in Your Browser — PDF to Audio — Script Review Preview",
+        "description": "A free PDF to audio tool: read PDF aloud in your browser, work through the paragraphs the file holds, then download the audio you approved.",
+        "author": {
+          "@type": "Organization",
+          "name": "PDF to Audio — Script Review Preview",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "PDF to Audio — Script Review Preview",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://site.example/read-pdf-aloud/"
+        },
+        "dateModified": "2026-12-08"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does my PDF open with nothing to read?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A file whose pages are only pictures holds no text to split, so there is nothing for the page to turn into paragraphs. Scanned pdfs need a text layer first: scanners and phone cameras can save a searchable PDF, and exporting the original document as text works too. If your file has a text layer and the list is still empty, tell us through the contact page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which voice reads it out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The voice comes from the voices installed on your own computer: your system voices, set in the operating system's speech settings. The browser speech synthesis reads out what it finds on the device, and MDN's guide to speech synthesis shows how that list is built, so the sound differs between Windows, macOS and Linux."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to read a PDF aloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There is no sign-up, no password and no details to enter. You open the page, choose a file and work with it in the tab you are already in, and the tool is there the next time you need it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the list contain fewer paragraphs than I expected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The split follows the text layer of the file. A page holding a header, a number and a picture can give one short paragraph, while a page of continuous text gives several. Text that exists only as an image is not turned into paragraphs, so the count follows what the file actually stores."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What audio file do I get?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One file for the whole list, in the order you left it. If the browser's MP3 encoder loads, you get an MP3; if it does not, you get a WAV, which is larger but plays anywhere."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

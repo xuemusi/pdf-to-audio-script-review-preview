@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T11:52:50.905Z",
+  "assets": {
+    "/images/proof-margin.png": {
+      "path": "/images/proof-margin.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "An open script page with printed text, a yellow sticky note, pencil, and blue highlighter resting on it.",
+      "subjectTags": [
+        "script",
+        "pencil",
+        "highlighter",
+        "sticky-note",
+        "printed-page"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T11:52:50.905Z",
+      "sourceEtag": "d5798a6c6db6f8c316be4b45913a6462"
+    },
+    "/images/reading-on-the-move.png": {
+      "path": "/images/reading-on-the-move.png",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A seated person holds and reads a printed document beside a blue bag in a transit-like interior.",
+      "subjectTags": [
+        "person",
+        "reading",
+        "printed-document",
+        "travel",
+        "public-transport"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T11:52:50.905Z",
+      "sourceEtag": "dd6c6a65af00a479c5d84505e934ed39"
+    },
+    "/images/scanned-page.png": {
+      "path": "/images/scanned-page.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A person opens the lid of a flatbed scanner and operates its control panel.",
+      "subjectTags": [
+        "scanner",
+        "person",
+        "flatbed",
+        "printed-page",
+        "office"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T11:52:50.905Z",
+      "sourceEtag": "75abc553c437e809b30b9dd37a29dde5"
+    },
+    "/images/script-desk.png": {
+      "path": "/images/script-desk.png",
+      "width": 865,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A stack of printed pages on a pale wooden desk with a clear pen laid across the top sheet.",
+      "subjectTags": [
+        "printed-pages",
+        "pen",
+        "desk",
+        "script",
+        "stationery"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T11:52:50.905Z",
+      "sourceEtag": "3a0104666527c5c088172020f2469a56"
+    },
+    "/images/writing-the-message.png": {
+      "path": "/images/writing-the-message.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Close-up of a hand using a black pen to write a short cursive note on rough-edged cream paper.",
+      "subjectTags": [
+        "hand",
+        "writing",
+        "pen",
+        "paper",
+        "note"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "some",
+      "qualityScore": 94,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T11:52:50.905Z",
+      "sourceEtag": "05ee84ff88ccf7a36319c6448163fdcc"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-08T11:52:50.905Z"
+  }
+}

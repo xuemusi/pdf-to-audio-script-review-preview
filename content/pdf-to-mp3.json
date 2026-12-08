@@ -1,0 +1,182 @@
+{
+  "title": "PDF to MP3 Export — PDF to Audio — Script Review Preview",
+  "description": "Convert a PDF to MP3 in your browser. Review every paragraph, remove repeated headers and footnote flags, then export MP3 or WAV.",
+  "h1": "PDF to MP3 — Export the Audio You Reviewed in Your Browser",
+  "heroText": "Turn a PDF into an audio file you approved yourself. The document opens in the page, breaks into paragraphs labelled with the page they came from, and flags the repeated headers, page numbers and footnote flags that would otherwise be read out loud. You accept, remove, edit and reorder the paragraphs, then export the ones you kept.",
+  "ctas": [
+    {
+      "label": "Start the PDF to MP3 export",
+      "href": "/pdf-to-mp3/",
+      "primary": true
+    },
+    {
+      "label": "Read PDF Aloud in Your Browser",
+      "href": "/read-pdf-aloud/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What this PDF to MP3 page gives you",
+      "body": "A PDF to MP3 conversion here is a review you do yourself, not a one-click convert. The page opens the document, shows you what it found, and exports only the paragraphs you keep.",
+      "items": [
+        {
+          "title": "Where the work happens",
+          "body": "The PDF is opened and read inside the page, on your own computer. Nothing is uploaded, the free version needs no account and no sign-in, and the text comes from [Mozilla's open-source PDF reader](https://github.com/mozilla/pdf.js), which runs in your browser."
+        },
+        {
+          "title": "The format you get",
+          "body": "MP3 when the in-browser encoder loads, WAV when it does not. Both files carry the same reviewed paragraphs, in the order you set, and either one plays in any media player."
+        },
+        {
+          "title": "The voice you hear",
+          "body": "Your browser's own speech feature, the [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API), does the talking, using the system voices your device already carries."
+        },
+        {
+          "title": "What it costs",
+          "body": "Nothing. The free version does the whole job, from opening the file to downloading the audio."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "How the export works, step by step",
+      "body": "Six steps, in order. You can change any of them until the moment you download the file.",
+      "steps": [
+        {
+          "title": "Open the document",
+          "body": "Drop the PDF onto the page and it opens there, with the text already split into paragraphs. Each paragraph keeps a label showing the page it came from, so you can find that passage in the original document later, and you can tell at a glance where a stray line came from."
+        },
+        {
+          "title": "Read the flags",
+          "body": "The page marks the lines that repeat across pages: running heads, page numbers and footnote flags. A flag is only a suggestion, so nothing disappears until you remove it yourself. Look at each one, because a repeated header is noise while a footnote flag can carry a citation you want read out."
+        },
+        {
+          "title": "Accept or remove",
+          "body": "Keep the paragraphs you want spoken and remove the ones you do not. The list shows exactly what will be spoken, so a wrong removal is visible before you listen. Your removals apply to the export only; the document you opened on your own disk is untouched."
+        },
+        {
+          "title": "Edit and reorder",
+          "body": "Fix a word the extraction got wrong, and move a paragraph to where it belongs. The order in the list is the order you hear and the order written into the audio file, so moving one paragraph changes the result and not just the display."
+        },
+        {
+          "title": "Play it and proofread by ear",
+          "body": "Press play and listen. The paragraph being spoken is highlighted, so you can follow the text with your eyes while you hear it, which is how a missing line or a wrong word shows up faster than reading the list does. Listening is optional: you can edit and export without playing anything first. If you only want the listening part, the Read PDF Aloud page has it on its own."
+        },
+        {
+          "title": "Download the audio",
+          "body": "Download the paragraphs you kept as one audio file and take it to any player. The file holds the wording and the order you approved, and nothing else. Keep it beside the document it came from, so the two together are the reading copy."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Where the free version falls short",
+      "body": "The free version works on text-based PDFs and gives you less than a hosted converter in a few known places. These are the cases where the output or the scope falls short.",
+      "items": [
+        {
+          "title": "No custom voices",
+          "body": "A new, cloned or studio voice cannot be created on request, and no voice pack can be bought."
+        }
+      ],
+      "table": {
+        "caption": "Cases that change the result, and what to do about them",
+        "columns": [
+          "Case",
+          "What happens",
+          "What you can do"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A scan of a printed page",
+              "There is no selectable text, so no paragraphs are found.",
+              "Use a PDF made from a digital file; characters inside images are not recognised."
+            ]
+          },
+          {
+            "cells": [
+              "A document with an unusual font",
+              "Words can come out garbled or joined together.",
+              "Edit the paragraph before you listen."
+            ]
+          },
+          {
+            "cells": [
+              "A two-column article",
+              "Text can arrive column by column instead of in reading order.",
+              "Reorder or edit the paragraphs in the list before you export."
+            ]
+          },
+          {
+            "cells": [
+              "A very long document",
+              "Splitting and reading stay on your device, so it takes longer.",
+              "Keep the tab open until the paragraphs are listed."
+            ]
+          },
+          {
+            "cells": [
+              "A page of images with captions",
+              "Only the text is read; the images themselves are ignored.",
+              "Add a short text description of the image to its paragraph if it matters."
+            ]
+          },
+          {
+            "cells": [
+              "A table inside the document",
+              "Cells can be read out of order or split across paragraphs.",
+              "Edit or remove the table paragraphs you do not want read."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask",
+      "body": "These are the questions that come up after the first try, answered with what the tool actually does."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I convert several PDFs at once?",
+      "answer": "No. This PDF to MP3 export handles one document at a time: open the file, review the paragraphs, download the audio, then start again with the next document. There is no folder queue and no background job to wait for."
+    },
+    {
+      "question": "Can I use the exported audio in a video or podcast?",
+      "answer": "Yes, the file is yours to use and the site adds no restriction to it. That is separate from the document itself: converting a PDF does not change who owns the copyright in the text or images it contains."
+    },
+    {
+      "question": "Will this work on my phone?",
+      "answer": "The page is built for a desktop browser. A phone can open a PDF and review the paragraph list, but the voice list and the in-browser encoder behave differently on small screens, so the export is less predictable there."
+    },
+    {
+      "question": "The audio sounds different from what I expected. Why?",
+      "answer": "The file is right; the voice is your device's. Speech is produced by your operating system's own read-aloud voice, so the pronunciation and pacing are your system's rather than a studio recording, and the same export can sound different on another computer."
+    },
+    {
+      "question": "How do I report a result that looks wrong?",
+      "answer": "Use the form on the [contact page](/contact/) and paste the paragraph as it was extracted, keep the page label it carried, and say what you expected instead. The owner of the site reads those messages."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "PDF to MP3 — Export the Audio You Reviewed in Your Browser",
+    "description": "Convert a PDF to MP3 in your browser: review every paragraph, remove repeated headers and footnote flags, then export MP3 or WAV.",
+    "author": {
+      "@type": "Organization",
+      "name": "PDF to Audio — Script Review Preview",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "PDF to Audio — Script Review Preview",
+      "url": "https://site.example/"
+    },
+    "inLanguage": "en",
+    "url": "https://site.example/pdf-to-mp3/"
+  }
+}

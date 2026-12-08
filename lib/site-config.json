@@ -1,0 +1,1405 @@
+{
+  "title": "PDF to Audio — Script Review Preview",
+  "description": "Turn a PDF into audio on your own device: check each paragraph with its page number, drop headers and footnotes, then listen and download the audio. Free, no sign-in.",
+  "brandName": "PDF to Audio — Script Review Preview",
+  "domain": "pdf-to-audio-script-review-preview.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "PDF to Audio — Script Review Preview: Free Local Review",
+      "description": "Review a PDF's script before you hear it. PDF to Audio pulls the text out in your browser, flags headers and footnotes, then reads it aloud.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "PDF to Audio",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "5338e20d5667d6477162305d4459552f00a3cab25a8a414f6109d0460eb5d8d9",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:f83ea7bdae3e1f47abd6e338b1f279ff82eb17a0077e05dee5711cc07cc3fa6d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/read-pdf-aloud/",
+      "contentKey": "read-pdf-aloud",
+      "title": "Read PDF Aloud in Your Browser — PDF to Audio — Script Review Preview",
+      "description": "A free PDF to audio tool: read PDF aloud in your browser, work through the paragraphs the file holds, then download the audio you approved.",
+      "index": true,
+      "canonical": "/read-pdf-aloud/",
+      "navLabel": "Read PDF Aloud",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/read-pdf-aloud/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d03dd2278262572101172016d71e004210e0848f24ed410e12ba4f02617ca114",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:08e922a61c1e8377a0e2e69cff0a4983a8715a8b520bb499eab5317bcf885919",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/pdf-to-mp3/",
+      "contentKey": "pdf-to-mp3",
+      "title": "PDF to MP3 Export — PDF to Audio — Script Review Preview",
+      "description": "Convert a PDF to MP3 in your browser. Review every paragraph, remove repeated headers and footnote flags, then export MP3 or WAV.",
+      "index": true,
+      "canonical": "/pdf-to-mp3/",
+      "navLabel": "PDF to MP3",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pdf-to-mp3/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "17bbf3d710954dab8f449e7d89897f1e766565512a518bda2dadeae147edc12e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f83dc02d7f9364bf6f90003ad92bde95e6045975cb15c9a457a51427a1c4fe21",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact PDF to Audio — Script Review Preview",
+      "description": "Send a message to the owner of PDF to Audio — Script Review Preview about a wrong result, a missing feature or a data request. The page has a working form.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b6f45e01b4a572fb8c41a155bf81785699d97fa511b218f1732becf68d4487a4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:535e18ea4ed38247a073426fe2123f9ddf585003f17bc139486232e2b785ff2c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy — PDF to Audio — Script Review Preview",
+      "description": "What PDF to Audio — Script Review Preview does with the PDF you open, the message you send and your browser. Documents are read on your own device and are not uploaded.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a1bc64785149c9b07ee4ef7487c10ba74a673a32c7f9cf083f9664a6489db2f6",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — PDF to Audio — Script Review Preview",
+      "description": "The terms for using PDF to Audio — Script Review Preview: what runs in your browser, what we promise, what we do not, and how to reach the owner.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0aab4ccf586e0bb84de9cfc700ddbce9d62adce1c354f4d3e777755f08354ff1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    }
+  ],
+  "nav": [
+    {
+      "label": "PDF to Audio",
+      "href": "/"
+    }
+  ],
+  "navGroups": [
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Read PDF Aloud",
+          "href": "/read-pdf-aloud/"
+        },
+        {
+          "label": "PDF to MP3",
+          "href": "/pdf-to-mp3/"
+        }
+      ]
+    }
+  ],
+  "navMore": [],
+  "design": {
+    "background": "#eef1f4",
+    "surface": "#ffffff",
+    "text": "#141b22",
+    "accent": "#0e5a6b",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "One petrol band, one white working card overlapping it, then",
+    "navigationModel": "One row: wordmark left, three page links grouped right on th",
+    "heroComposition": "The band carries the site name in the display serif, the fir",
+    "radiusFamily": "4px on controls, 8px on the card, nothing rounder",
+    "buttonGeometry": "Flat rectangles with 4px corners, 44px minimum height, one f",
+    "surfaceTreatment": "White cards on a cool grey ground; the only shadow in the sy",
+    "backgroundTexture": "None. The paper idea lives in the type, the gutter and the f",
+    "dataDisplay": "Page labels and flags in a left gutter column; times and pag",
+    "iconLanguage": "Line icons on a 24px grid with a 1.5px stroke in petrol; the",
+    "sectionSequence": [
+      "tool",
+      "supporting",
+      "privacy",
+      "faq",
+      "start"
+    ],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the 900ms speaking bars on the play control while a paragrap",
+      "the progress bar filling as pages are parsed",
+      "the amber flag moving to the paragraph being spoken"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 78,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#eef1f4",
+      "surface": "#ffffff",
+      "text": "#141b22",
+      "accent": "#0e5a6b",
+      "secondary": "#e8a317",
+      "gradient": {
+        "angle": 165,
+        "from": "#d3dfe4",
+        "to": "#abc4cb"
+      },
+      "font": "'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif",
+      "headingFont": "'Newsreader', 'Iowan Old Style', Georgia, serif"
+    },
+    "variantDefaults": {
+      "hero": "A petrol band with the name in the display serif, the openin",
+      "tool": "A white card: a large drop zone with an outlined Choose PDF",
+      "faq": "Questions as a definition list at the body measure, no card"
+    },
+    "aestheticDirection": "cool galley proof: a deep petrol field, one white working ca",
+    "customDialect": {
+      "space": {
+        "related": 0.8,
+        "group": 1.1,
+        "section": 1.3
+      },
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.6,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "PDF to Audio — Script Review Preview",
+      "lede": "Drop in a PDF, correct the paragraph list with its page labels and flags, then hear it read aloud and keep the audio."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "One row on a petrol band: logo and wordmark left, three page"
+        },
+        {
+          "type": "hero",
+          "variant": "Petrol band carrying the site name in the display serif, one",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "The white card overlapping the band's lower edge. Before inp",
+          "capability": "pdf-script-review"
+        },
+        {
+          "type": "tool",
+          "variant": "The playback rail on the right of the same card, present onl",
+          "capability": "play-and-export-audio"
+        },
+        {
+          "type": "group",
+          "source": "supporting",
+          "span": 12,
+          "children": [
+            {
+              "type": "prose",
+              "variant": "Section heading left, the six review steps as a two-column l",
+              "emphasis": "normal"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "privacy",
+          "span": 12,
+          "children": [
+            {
+              "type": "prose",
+              "variant": "Section heading left, the seven notes as a two-column list;",
+              "emphasis": "normal"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "faq",
+          "span": 12,
+          "children": [
+            {
+              "type": "prose",
+              "emphasis": "normal"
+            },
+            {
+              "type": "faq",
+              "variant": "Questions as a definition list in one column at a 78-charact"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "start",
+          "span": 12,
+          "children": [
+            {
+              "type": "prose",
+              "emphasis": "normal"
+            },
+            {
+              "type": "actions",
+              "variant": "One quiet underlined link back to this page's tool, labelled"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/read-pdf-aloud/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Petrol band with the page name and one sentence; the primary",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "The same white card as the home, preset for reading: the dro",
+            "capability": "pdf-script-review"
+          },
+          {
+            "type": "tool",
+            "variant": "The playback rail on the right of the card, with the voice s",
+            "capability": "play-and-export-audio"
+          },
+          {
+            "type": "group",
+            "source": "answer",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "steps",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              },
+              {
+                "type": "table",
+                "variant": "The three marks table, set full width with the caption above"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "use-cases",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "faq",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              },
+              {
+                "type": "faq",
+                "variant": "Questions as a definition list at a 78-character measure."
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "One quiet link back to this page's tool, labelled with the t"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pdf-to-mp3/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Petrol band with the page name and one sentence; the primary",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "The same white card as the home, preset for export: the drop",
+            "capability": "pdf-script-review"
+          },
+          {
+            "type": "tool",
+            "variant": "The playback rail on the right of the card; the export contr",
+            "capability": "play-and-export-audio"
+          },
+          {
+            "type": "group",
+            "source": "answer",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "steps",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "limits",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              },
+              {
+                "type": "table",
+                "variant": "The cases table set full width, with the case column in bold"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "faq",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              },
+              {
+                "type": "faq",
+                "variant": "Questions as a definition list at a 78-character measure."
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "One quiet link back to this page's tool, labelled with the t"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Cool grey ground with the page name and one sentence; no ban",
+            "emphasis": "lead"
+          },
+          {
+            "type": "form",
+            "variant": "One white card holding three stacked fields and one filled s",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "input",
+                "label": "Your name",
+                "name": "name",
+                "required": true
+              },
+              {
+                "type": "input",
+                "label": "An address you can be replied to",
+                "name": "email",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "textarea",
+                "label": "Your message",
+                "name": "message",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "messages",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "how-it-works",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "not-covered",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "reply",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "One row on a petrol band: logo and wordmark left, three page"
+          },
+          {
+            "type": "hero",
+            "variant": "Petrol band carrying the site name in the display serif, one",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "The white card overlapping the band's lower edge. Before inp",
+            "capability": "pdf-script-review"
+          },
+          {
+            "type": "tool",
+            "variant": "The playback rail on the right of the same card, present onl",
+            "capability": "play-and-export-audio"
+          },
+          {
+            "type": "group",
+            "source": "supporting",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "Section heading left, the six review steps as a two-column l",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "privacy",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "Section heading left, the seven notes as a two-column list;",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "faq",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              },
+              {
+                "type": "faq",
+                "variant": "Questions as a definition list in one column at a 78-charact"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "source": "start",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "emphasis": "normal"
+              },
+              {
+                "type": "actions",
+                "variant": "One quiet underlined link back to this page's tool, labelled"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "pdf-script-review",
+      "title": "Review a PDF's paragraphs before anything is spoken",
+      "jtbd": "Drop a PDF into the page and it opens in your browser, splits into page-labelled paragraphs, flags repeated headers, page numbers and footnotes for you to accept or remove, and lets you edit or reorder the list before a word is spoken.",
+      "inputs": [
+        {
+          "id": "document",
+          "kind": "file",
+          "label": "Choose a PDF",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "a text-based PDF of 10-300 pages (a paper, report or book), 1-20 MB, with a selectable text layer"
+          }
+        },
+        {
+          "id": "text",
+          "kind": "text",
+          "label": "Or paste the text",
+          "placeholder": "Paste the text here if you have no PDF",
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "a few paragraphs of plain text copied out of a document"
+          }
+        }
+      ],
+      "output": {
+        "label": "the paragraph list",
+        "description": "one row per paragraph, each labelled with the page it came from, with running heads, page numbers and footnotes flagged for the visitor to keep or remove, editable and reorderable"
+      },
+      "acceptance": [
+        {
+          "id": "invoice-becomes-paragraphs",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "126.00"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 1500
+            }
+          ],
+          "files": {
+            "document": {
+              "name": "sample-invoice.pdf",
+              "mimeType": "application/pdf",
+              "base64": "JVBERi0xLjQK"
+            }
+          },
+          "steps": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "id": "paste-text-alternative",
+          "given": {
+            "text": "The door was open.\nA second paragraph."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "The door was open."
+            },
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "actions": [
+            {
+              "do": "type",
+              "target": "[data-text-input]",
+              "text": "The door was open.\nA second paragraph."
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 600
+            }
+          ],
+          "files": {
+            "document": null
+          },
+          "steps": [
+            "s1"
+          ]
+        },
+        {
+          "id": "file-that-is-not-a-pdf",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "could not be opened as a PDF"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 600
+            }
+          ],
+          "files": {
+            "document": {
+              "name": "notes.pdf",
+              "mimeType": "application/pdf",
+              "base64": "bm90IGEgcGRm"
+            }
+          },
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The file is parsed in the visitor's own browser by pdf.js (Apache-2.0, ev_005), which the page loads from the site's own static files; no document text is sent anywhere. The optional local voice (onnx"
+    },
+    {
+      "id": "play-and-export-audio",
+      "title": "Hear the reviewed list and take the audio away",
+      "jtbd": "Play the reviewed paragraphs aloud on your own device with the spoken paragraph highlighted, then download the kept paragraphs as an audio file: MP3 when the in-browser encoder loads, WAV otherwise.",
+      "inputs": [
+        {
+          "id": "voice",
+          "kind": "select",
+          "label": "Voice",
+          "options": [
+            {
+              "value": "device-default",
+              "label": "Device default"
+            },
+            {
+              "value": "daniel",
+              "label": "Daniel"
+            },
+            {
+              "value": "samantha",
+              "label": "Samantha"
+            }
+          ]
+        },
+        {
+          "id": "speed",
+          "kind": "select",
+          "label": "Speed",
+          "options": [
+            {
+              "value": "0.75",
+              "label": "0.75×"
+            },
+            {
+              "value": "1",
+              "label": "1×"
+            },
+            {
+              "value": "1.25",
+              "label": "1.25×"
+            },
+            {
+              "value": "1.5",
+              "label": "1.5×"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "the spoken paragraph and the audio file",
+        "description": "the paragraph being read is marked in the list, the position and elapsed time are shown, and one audio file of the kept paragraphs can be downloaded as MP3 when the in-browser encoder loads, WAV other"
+      },
+      "acceptance": [
+        {
+          "id": "review-then-export",
+          "given": {
+            "voice": "device-default",
+            "speed": "1"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-download]",
+              "contains": "Download audio"
+            }
+          ],
+          "setup": [
+            {
+              "toolId": "pdf-script-review",
+              "acceptanceId": "invoice-becomes-paragraphs"
+            }
+          ],
+          "steps": [
+            "s5"
+          ]
+        },
+        {
+          "id": "play-control-and-voice-note",
+          "given": {
+            "voice": "device-default"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-play]",
+              "contains": "Play kept paragraphs"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-voice-note]",
+              "contains": "device's own voices"
+            }
+          ],
+          "setup": [
+            {
+              "toolId": "pdf-script-review",
+              "acceptanceId": "invoice-becomes-paragraphs"
+            }
+          ],
+          "steps": [
+            "s4"
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Playback uses the browser's own speech engine with the voices installed on the visitor's device; nothing about the document or the spoken text is sent to a server. The export is encoded in the page (M"
+    },
+    {
+      "id": "contact-message",
+      "title": "Send the owner a message",
+      "jtbd": "Send a message to the owner of PDF to Audio — Script Review Preview from the form on the contact page and see on the page that it was sent.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true,
+          "typical": {
+            "kind": "text",
+            "profile": "a first name is enough"
+          }
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "An address you can be replied to",
+          "required": true,
+          "typical": {
+            "kind": "text",
+            "profile": "one working email address"
+          }
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "one paragraph about a wrong result, a missing feature or a deletion request"
+          }
+        }
+      ],
+      "output": {
+        "label": "a stored message and a status line",
+        "description": "the message is stored on the site's own backend and the form shows a status line saying it was sent"
+      },
+      "acceptance": [
+        {
+          "id": "message-is-sent",
+          "given": {
+            "name": "A Reader",
+            "email": "reader@example.com",
+            "message": "The extraction split my two-column PDF into the wrong order."
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 900
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-form-status]",
+              "contains": "sent"
+            }
+          ]
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "The message is posted to the site's own backend, stored there and read by the owner; it is never passed to a third-party provider."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Drop a PDF into the page and it opens in your browser, splits into page-labelled paragraphs, flags repeated headers, page numbers and footnotes for you to accept or remove, and lets you edit or reorder the list before a word is spoken.",
+      "Play the reviewed paragraphs aloud on your own device with the spoken paragraph highlighted, then download the kept paragraphs as an audio file: MP3 when the in-browser encoder loads, WAV otherwise."
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "e5c7db7ec59bc0b06d16a3003d096aa7c2674f2ee06f4172eb3d2110c02ca3af",
+  "assetPlan": [
+    {
+      "path": "/images/proof-margin.png",
+      "subject": "A printed script page marked up in the margin",
+      "purpose": "",
+      "alt": "A printed page with pencil marks in the margin beside it.",
+      "source": "https://images.pexels.com/photos/9489804/pexels-photo-9489804.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-a-pencil-on-top-of-a-book-9489804/",
+      "license": "pexels-license",
+      "attribution": "Yaroslav Shuraev via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a flat rectangle at the right of the petrol band, warm paper against cold petrol, squared off so it reads as a page on a desk, with no text over it.",
+      "shape": "a plain 8px-cornered rectangle, 320 by 240, cropped flat to the page edge",
+      "caption": "The printed page and the marked margin beside it — the two things this tool works between."
+    },
+    {
+      "path": "/images/script-desk.png",
+      "subject": "A stack of printed pages on a desk with a pen beside them",
+      "purpose": "",
+      "alt": "A stack of printed pages on a desk with a pen laid across them.",
+      "source": "https://images.pexels.com/photos/12585773/pexels-photo-12585773.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/pen-lying-on-top-of-a-newspaper-12585773/",
+      "license": "pexels-license",
+      "attribution": "BOOM 💥 Photography via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "supporting",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a wide figure at the head of the section, cropped to a band so it reads as a desk seen from above, with the amber flags of the list carrying the colour i",
+      "shape": "a wide 16:7 crop"
+    },
+    {
+      "path": "/images/reading-on-the-move.png",
+      "subject": "A person reading a printed document while travelling",
+      "purpose": "",
+      "alt": "A person reading a printed document while travelling.",
+      "source": "https://images.pexels.com/photos/1019339/mobile-notes-man-business-1019339.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-in-gray-shirt-holding-black-smartphone-and-brown-book-1019339/",
+      "license": "pexels-license",
+      "attribution": "ClickerHappy via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/read-pdf-aloud/",
+      "sectionId": "use-cases",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a wide figure at the head of the use-cases section, cropped to a band and placed on the cool grey ground so the section reads as one movement.",
+      "shape": "a wide 16:7 crop"
+    },
+    {
+      "path": "/images/scanned-page.png",
+      "subject": "A printed page lying on a flatbed scanner glass",
+      "purpose": "",
+      "alt": "A printed page lying on the glass of a flatbed scanner.",
+      "source": "https://images.pexels.com/photos/9301897/pexels-photo-9301897.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-man-operating-a-photocopier-9301897/",
+      "license": "pexels-license",
+      "attribution": "Mikhail Nilov via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/pdf-to-mp3/",
+      "sectionId": "limits",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a wide figure at the head of the limits section so the first case in the table is visible as a picture before it is read as a row.",
+      "shape": "a wide 16:7 crop"
+    },
+    {
+      "path": "/images/writing-the-message.png",
+      "subject": "A hand writing a short note on paper",
+      "purpose": "",
+      "alt": "A hand writing a short note on a sheet of paper.",
+      "source": "https://images.pexels.com/photos/5425602/pexels-photo-5425602.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-person-writing-on-a-paper-5425602/",
+      "license": "pexels-license",
+      "attribution": "Anna Tarazevich via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/contact/",
+      "sectionId": "messages",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a wide figure at the head of the messages section, cropped to a band on the cool grey ground, so the page's four kinds of message read as one movement.",
+      "shape": "a wide 16:7 crop"
+    },
+    {
+      "path": "/images/entities/mark-running-heads.svg",
+      "subject": "Running heads",
+      "purpose": "",
+      "alt": "Running heads",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "mark-running-heads",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/mark-page-numbers.svg",
+      "subject": "Page numbers",
+      "purpose": "",
+      "alt": "Page numbers",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "mark-page-numbers",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/mark-footnotes.svg",
+      "subject": "Footnote flags",
+      "purpose": "",
+      "alt": "Footnote flags",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "mark-footnotes",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/a-scan-of-a-printed-page.svg",
+      "subject": "A scan of a printed page",
+      "purpose": "",
+      "alt": "A scan of a printed page",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "A scan of a printed page",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/a-document-with-an-unusual-font.svg",
+      "subject": "A document with an unusual font",
+      "purpose": "",
+      "alt": "A document with an unusual font",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "A document with an unusual font",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/a-two-column-article.svg",
+      "subject": "A two-column article",
+      "purpose": "",
+      "alt": "A two-column article",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "A two-column article",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/a-very-long-document.svg",
+      "subject": "A very long document",
+      "purpose": "",
+      "alt": "A very long document",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "A very long document",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/a-page-of-images-with-captions.svg",
+      "subject": "A page of images with captions",
+      "purpose": "",
+      "alt": "A page of images with captions",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "A page of images with captions",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/a-table-inside-the-document.svg",
+      "subject": "A table inside the document",
+      "purpose": "",
+      "alt": "A table inside the document",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "A table inside the document",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pdfjs.svg",
+      "subject": "pdf.js",
+      "purpose": "",
+      "alt": "pdf.js",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pdfjs",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/piper.svg",
+      "subject": "Piper",
+      "purpose": "",
+      "alt": "Piper",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "piper",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#EEF1F4;--surface:#FFFFFF;--text:#141B22;--muted:#4A5A64;--accent:#0E5A6B;--accent-deep:#093F4A;--accent-hover:#0B4C5A;--notready:#C7D4D9;--flag:#E8A317;--flag-tint:#FBE6B4;--font-display:'Newsreader','Iowan Old Style',Georgia,serif;--font-body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;--container:1200px;--radius-control:4px;--radius-card:8px;--space-related:8px;--space-group:24px;--space-section:72px;--step--1:14px;--step-0:17px;--step-1:19px;--step-2:28px;--step-3:44px}\n*,*::before,*::after{box-sizing:border-box}\nhtml{-webkit-text-size-adjust:100%}\nbody{margin:0;background:var(--background);color:var(--text);font:400 var(--step-0)/1.6 var(--font-body);text-wrap:pretty}\nh1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.015em;line-height:1.15;text-wrap:balance;margin:0}\nh1{font-size:clamp(2.1rem,3.2vw,var(--step-3));max-width:20ch}\nh2{font-size:var(--step-2)}\nh3{font-size:var(--step-1)}\np,li{margin:0 0 var(--space-related)}\nimg{display:block;max-width:100%}\na{color:var(--accent);text-underline-offset:3px}\n:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:2px}\n.container{max-width:var(--container);margin-inline:auto;padding-inline:24px;width:100%}\n.skip{position:absolute;left:-9999px;top:0;background:var(--surface);padding:12px 16px;z-index:5}\n.skip:focus{left:8px;top:8px}\n.sitehead{background:var(--accent)}\n.sitehead .container{display:flex;align-items:center;gap:24px;min-height:64px}\n.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--font-display);font-size:20px;font-weight:600}\n.brand svg{width:30px;height:30px;flex:none}\n.sitehead nav{margin-left:auto;display:flex;gap:22px}\n.sitehead nav a{color:#EAF2F4;text-decoration:none;font-size:var(--step--1)}\n.sitehead nav a:hover{color:#fff;text-decoration:underline}\n.band{background:var(--accent);color:#fff;padding:40px 0 104px}\n.band-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:center}\n.band .lede{font-size:var(--step-0);max-width:60ch;color:#EAF2F4;margin-top:16px}\n.band-cta{margin-top:20px}\n.band-cta .quiet{color:#fff}\n.band-figure{margin:0}\n.band-figure img{width:340px;height:230px;object-fit:cover;border-radius:var(--radius-card)}\n.band :focus-visible{outline-color:#fff}\n.card{position:relative;margin-top:-72px;background:var(--surface);border-radius:var(--radius-card);box-shadow:0 18px 40px rgba(14,90,107,.22);padding:24px}\n.dropzone{border:2px dashed var(--accent);border-radius:var(--radius-card);background:#F7FAFB;padding:40px 28px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}\n.dropzone.is-dragging{border-style:solid;border-color:var(--text);background:#E3EEF1}\n.dropzone p{margin:0}\n.dz-title{font-family:var(--font-display);font-size:22px;font-weight:600}\n.dz-hint{font-size:var(--step--1);color:var(--muted)}\n.dz-links{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;font-size:var(--step--1)}\n.paste{margin-top:20px}\n.label{font-size:var(--step--1);color:var(--muted);display:block;margin-bottom:6px}\n.input,textarea.input,select.input{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--muted);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font:inherit}\ntextarea.input{min-height:76px;resize:vertical}\nselect.input{appearance:none;padding-right:36px}\n.select-wrap{position:relative;display:block}\n.select-wrap::after{content:'';position:absolute;right:14px;top:50%;width:0;height:0;margin-top:-4px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:6px solid var(--muted);pointer-events:none}\n.btn{appearance:none;border:0;border-radius:var(--radius-control);min-height:44px;padding:0 20px;font:600 var(--step-0)/1 var(--font-body);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}\n.btn-primary{background:var(--accent);color:#fff}\n.btn-primary:hover{background:var(--accent-hover)}\n.btn-primary:active{background:var(--accent-deep)}\n.btn-primary[aria-disabled=true]{background:var(--notready);color:var(--text);cursor:not-allowed}\n.btn-secondary{background:var(--surface);color:var(--accent);border:2px solid var(--accent)}\n.btn-secondary:hover{background:#E3EEF1}\n.btn-secondary:active{background:#DCE8EB}\n.btn-secondary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n#file:hover{opacity:.85}\n#file:focus-visible{outline:3px solid var(--accent);outline-offset:4px}\nselect.input:hover{border-color:var(--accent);background:#F7FAFB}\nselect.input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.quiet{display:inline-flex;align-items:center;min-height:24px;color:var(--accent);text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;font:inherit;cursor:pointer}\n.quiet:hover{color:var(--accent-deep)}\n.under-tool{margin-top:20px;max-width:78ch;font-size:var(--step--1);color:var(--muted)}\n.under-tool p{margin:0 0 6px}\n.work{margin-top:22px;border-top:1px solid #C9D4DA;padding-top:20px}\n.work[hidden]{display:none}\n.stage{font-weight:600;margin:0 0 10px}\n.progress{height:8px;border-radius:4px;background:#DCE6EA;overflow:hidden}\n.progress>span{display:block;height:100%;background:var(--accent);width:0;transition:width .3s ease}\n.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:14px 0 0;padding:0;font-size:var(--step--1);color:var(--muted)}\n.chips li{background:#EEF1F4;border-radius:3px;padding:4px 10px;margin:0}\n.chips li.done{background:#E3EEF1;color:var(--accent-deep)}\n.review{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px}\n.review[hidden]{display:none}\n.paras{list-style:none;margin:0;padding:0;max-height:420px;overflow:auto}\n.paras li{border-bottom:1px solid #E1E7EA;padding:14px 0;margin:0}\n.row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start}\n.page-label{font-size:var(--step--1);color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}\n.flag{display:inline-block;background:var(--flag);color:var(--text);border:2px solid var(--accent-deep);border-radius:3px;padding:1px 8px;font-size:var(--step--1);margin-bottom:6px}\n.para-text{margin:0}\n.row-actions{display:flex;gap:14px;margin-top:8px;font-size:var(--step--1)}\n.row-speaking{background:var(--flag-tint);box-shadow:inset 4px 0 0 var(--flag);padding-left:8px}\n.rail{display:flex;flex-direction:column;gap:14px;border-left:1px solid #E1E7EA;padding-left:20px}\n.rail .note{font-size:var(--step--1);color:var(--muted);margin:0}\n.time{font-variant-numeric:tabular-nums;font-size:var(--step--1);color:var(--muted);margin:0}\n.equalizer{display:inline-flex;gap:3px;align-items:flex-end;height:15px}\n.equalizer i{width:3px;background:currentColor;height:7px}\n.equalizer.playing i{animation:speak .9s ease-in-out infinite}\n.equalizer.playing i:nth-child(2){animation-delay:.15s}\n.equalizer.playing i:nth-child(3){animation-delay:.3s}\n@keyframes speak{0%,100%{height:5px}50%{height:15px}}\nsection{padding-block:var(--space-section)}\n.section-head{font-size:var(--step-2);margin-bottom:var(--space-group);max-width:24ch}\n.measure{max-width:78ch}\n.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin:0;padding-left:20px}\n.two-col>li{margin:0}\n.two-col h3{margin-bottom:4px}\ndl{margin:0}\ndt{font-weight:600;margin-top:20px}\ndd{margin:4px 0 0;max-width:78ch}\ntable{width:100%;border-collapse:collapse;margin-top:var(--space-group)}\nth,td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid #C9D4DA;vertical-align:top}\nth{font-weight:600}\nfooter{background:var(--surface);padding:40px 0;margin-top:var(--space-section)}\n.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}\n.foot-grid h3{font-size:var(--step--1);font-family:var(--font-body);font-weight:600;margin-bottom:10px}\n.foot-grid ul{list-style:none;margin:0;padding:0}\n.foot-grid li{margin:0 0 8px}\n.foot-grid a{font-size:var(--step--1);color:var(--accent)}\n.foot-note{margin:28px 0 0;padding-top:20px;border-top:1px solid #C9D4DA;font-size:var(--step--1);color:var(--muted);max-width:78ch}\n[data-state=\"ready\"] .inputstate,[data-state=\"working\"] .inputstate{display:none}\n[data-state=\"ready\"] .work,[data-state=\"working\"] .work{display:block}\n[data-state=\"ready\"] .review{display:none}\n[data-state=\"result\"] .inputstate{display:none}\n[data-state=\"result\"] .review{display:grid}\n@media (max-width:900px){.band-grid{grid-template-columns:minmax(0,1fr)}.band-figure img{width:100%;height:150px}.card{margin-top:-56px}.review{grid-template-columns:minmax(0,1fr)}.rail{border-left:0;border-top:1px solid #E1E7EA;padding-left:0;padding-top:20px}.two-col{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:64px minmax(0,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}\n@media (max-width:640px){:root{--space-section:48px}.container{padding-inline:16px}.band{padding-top:24px;padding-bottom:72px}.band .lede{font-size:16px;margin-top:10px}.band-cta{margin-top:12px}.card{margin-top:-48px}.btn{width:100%}.sitehead .container{min-height:56px}.sitehead nav{gap:14px}.sitehead nav a{font-size:13px}.wordmark{display:none}}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "pdf-script-review",
+      "play-and-export-audio",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Newsreader:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/proof-margin.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Tool",
+      "links": [
+        {
+          "label": "Read PDF Aloud",
+          "href": "/read-pdf-aloud/"
+        },
+        {
+          "label": "PDF to MP3",
+          "href": "/pdf-to-mp3/"
+        }
+      ]
+    },
+    {
+      "title": "Write to us",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "PDF to Audio — Script Review Preview is an independent site run by its owner, not affiliated with Mozilla or the model's author. Documents are read in your own browser and are never uploaded."
+}

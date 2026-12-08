@@ -1,0 +1,93 @@
+{
+  "title": "Contact PDF to Audio — Script Review Preview",
+  "description": "Send a message to the owner of PDF to Audio — Script Review Preview about a wrong result, a missing feature or a data request. The page has a working form.",
+  "h1": "Contact PDF to Audio — Script Review Preview",
+  "heroText": "Write to the person who runs PDF to Audio — Script Review Preview from the form on this page. Your message is stored on the site's own backend and read by the owner, who is the only person working on this site.",
+  "ctas": [
+    {
+      "label": "See what the site keeps",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "messages",
+      "title": "What to write about",
+      "body": "One note per kind of message keeps the answer short. Give the details listed below and the reply can usually be sent without another round of questions.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Paste the paragraph as it was extracted, keep the page label it carried, and say what you expected instead."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you tried to do, at which step it came up, and what your document needed."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want removed and when you sent it, and the message is deleted once the request is settled."
+        },
+        {
+          "title": "A question about the free version",
+          "body": "Say what you are converting and where you stopped, so the answer can match your document."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the form works",
+      "body": "The form on this page is the site's own contact form. It needs no account and sends nothing anywhere else.",
+      "items": [
+        {
+          "title": "What to fill in",
+          "body": "Your name, an address you can be replied to, and the message itself. Nothing else is required."
+        },
+        {
+          "title": "What happens to it",
+          "body": "The message is stored on the site's backend and read by the owner, who answers as soon as time allows."
+        },
+        {
+          "title": "What is kept",
+          "body": "Only what you write in the form. The [privacy page](/privacy/) explains what the site holds."
+        }
+      ]
+    },
+    {
+      "id": "not-covered",
+      "title": "What this site cannot help with",
+      "body": "A free tool that runs in the browser has limits. Saying so now saves you a wait for an answer that would not help.",
+      "items": [
+        {
+          "title": "Repairing a document",
+          "body": "The site does not repair a broken PDF and does not recognise characters inside scanned images."
+        },
+        {
+          "title": "A custom voice",
+          "body": "No new, cloned or studio voice can be made on request, and no voice pack can be bought."
+        },
+        {
+          "title": "Bulk or scheduled work",
+          "body": "One document at a time, in your browser. There is no folder queue and no automation to set up."
+        },
+        {
+          "title": "Other services, or billing",
+          "body": "The tool is free and has no accounts, so there is no invoice to query. Questions about other products belong with those products."
+        }
+      ]
+    },
+    {
+      "id": "reply",
+      "title": "When to expect an answer",
+      "body": "One person runs this site, so messages are answered by the owner rather than by a support desk, and they are read in the order they arrive."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact PDF to Audio — Script Review Preview",
+    "description": "Send a message to the owner of PDF to Audio — Script Review Preview about a wrong result, a missing feature or a data request.",
+    "inLanguage": "en",
+    "url": "https://site.example/contact/"
+  }
+}

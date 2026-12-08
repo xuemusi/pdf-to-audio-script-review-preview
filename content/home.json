@@ -1,0 +1,135 @@
+{
+  "title": "PDF to Audio — Script Review Preview: Free Local Review",
+  "description": "Review a PDF's script before you hear it. PDF to Audio pulls the text out in your browser, flags headers and footnotes, then reads it aloud.",
+  "h1": "PDF to Audio — Script Review Preview",
+  "heroText": "Drop a PDF into the page and PDF to Audio — Script Review Preview turns it into a list of page-labelled paragraphs you can correct before anything is spoken. Repeated headers, page numbers and footnotes are flagged for you to accept or remove. Play the reviewed text aloud, then download the paragraphs you kept. It is free to use.",
+  "ctas": [
+    {
+      "label": "Choose a PDF",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read PDF aloud",
+      "href": "/read-pdf-aloud/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "supporting",
+      "title": "How the review works",
+      "body": "The tool turns a PDF into a script you can correct, and then reads that script aloud. Nothing is spoken until the paragraph list looks right to you.",
+      "items": [
+        {
+          "title": "Paragraphs keep their page number",
+          "body": "pdf text extraction uses [an open-source PDF library for the browser](https://github.com/mozilla/pdf.js) under the Apache licence, so each paragraph arrives labelled with the page it came from."
+        },
+        {
+          "title": "Running heads are flagged, not dropped",
+          "body": "A header line repeated across pages, page numbers and footnotes are marked for you, and you decide which to keep or remove."
+        },
+        {
+          "title": "Reading order is yours to set",
+          "body": "Edit a paragraph, move it up or down, or delete it. The order you leave the list in is the order the voice reads."
+        },
+        {
+          "title": "The spoken paragraph is highlighted",
+          "body": "Playback follows your list and highlights the paragraph being read, so you can see where you are in the document."
+        },
+        {
+          "title": "One audio file at the end",
+          "body": "The paragraphs you kept are recorded into a single file you can download. The [PDF to MP3 page](/pdf-to-mp3/) explains what the browser can encode."
+        },
+        {
+          "title": "Big files take a moment",
+          "body": "Splitting a large document takes a while in the browser, and the page stays usable while the paragraph list builds."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your document and your voice",
+      "body": "You can review a PDF without uploading the file to anyone.",
+      "items": [
+        {
+          "title": "Your document stays in your browser",
+          "body": "The file is opened by your own browser and its text is read there. No copy of the document reaches the site's servers."
+        },
+        {
+          "title": "Online voices are marked as online",
+          "body": "Each voice in the list is marked on-device or online. An online voice may send the spoken text to that provider's own service, as [MDN Web Docs explains](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice)."
+        },
+        {
+          "title": "The optional on-device voice downloads once",
+          "body": "The higher-quality voice pulls its model files from a public model host on first use and then runs on your machine. The model is published under the Apache licence."
+        },
+        {
+          "title": "Scanned pages have nothing to read",
+          "body": "The text comes from the document's own text layer. A scanned PDF without one has no text for the tool to read."
+        },
+        {
+          "title": "You need the right to use the document",
+          "body": "Open files you own or files you are licensed to read. The tool makes no rights claim on your behalf."
+        },
+        {
+          "title": "Independent, and built on open parts",
+          "body": "PDF to Audio — Script Review Preview is an independent site run by its owner, not affiliated with Mozilla or the model's author. The [privacy page](/privacy/) and the [terms of use](/terms/) spell out the details."
+        },
+        {
+          "title": "Something came out wrong",
+          "body": "If a document comes out badly, the [contact page](/contact/) takes a message with the file's details."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask",
+      "body": "Short answers to the questions that come up most often."
+    },
+    {
+      "id": "start",
+      "title": "Start the review",
+      "body": "The file picker sits at the top of the first screen, and the paragraph list is where the work happens."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which browsers can run the tool?",
+      "answer": "A recent desktop browser: Chrome, Edge, Safari or Firefox. The speech engine and the audio recorder are standard features of current browsers ([MDN Web Docs on the recorder](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder)), so nothing needs installing and no plugin needs enabling."
+    },
+    {
+      "question": "How large a PDF can I open?",
+      "answer": "The work happens in your browser's memory. Ordinary reports, papers and books open fine; a very large file can strain a small device. If a document will not open, try a shorter one."
+    },
+    {
+      "question": "What format does the downloaded audio come in?",
+      "answer": "MP3 when the browser has an MP3 encoder available, and WAV when it does not. The export control names the format it will give you before you save, so you always know which file you are keeping."
+    },
+    {
+      "question": "Do I need an account or a paid plan?",
+      "answer": "No. There is no account to create, no plan and no checkout on this site. Nothing needs registering for and nothing needs subscribing to."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PDF to Audio — Script Review Preview",
+    "description": "Review a PDF's script in your browser, then hear the paragraphs you kept read aloud.",
+    "url": "https://site.example/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "featureList": [
+      "Page-labelled paragraph extraction from PDF",
+      "Flagged running heads, page numbers and footnotes",
+      "Editable and reorderable paragraph list",
+      "Read aloud with the spoken paragraph highlighted",
+      "Audio download of the kept paragraphs"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "PDF to Audio — Script Review Preview",
+      "url": "https://site.example/"
+    }
+  }
+}

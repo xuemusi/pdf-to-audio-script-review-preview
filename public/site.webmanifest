@@ -1,0 +1,16 @@
+{
+  "name": "PDF to Audio — Script Review Preview",
+  "short_name": "PDF to Audio — Script Re",
+  "description": "Turn a PDF into audio on your own device: check each paragraph with its page number, drop headers and footnotes, then listen and download the audio. Free, no sign-in.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#eef1f4",
+  "theme_color": "#eef1f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

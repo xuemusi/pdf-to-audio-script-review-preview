@@ -14,7 +14,7 @@
     {
       "id": "about-these-terms",
       "title": "About these terms",
-      "body": "PDF to Audio — Script Review Preview is an independent site run by its owner, not affiliated with Mozilla or the model's author. Read them before you drop a PDF into the page.",
+      "body": "PDF to Audio — Script Review Preview is an independent site run by its owner, not affiliated with Mozilla or with any other project it uses code from. Read them before you drop a PDF into the page.",
       "items": [
         {
           "title": "What the tool does",
@@ -37,7 +37,7 @@
       "items": [
         {
           "title": "Reading it aloud",
-          "body": "Your browser's own text to speech engine speaks the paragraphs through browser speech synthesis, so the voice you hear is one already installed on your machine."
+          "body": "The page's own speech engine runs inside your browser and speaks the paragraphs you keep, so the audio is produced on your device and never sent to a server."
         }
       ]
     },
@@ -70,17 +70,17 @@
           },
           {
             "cells": [
-              "Piper",
-              "Local neural text to speech model family",
-              "MIT"
+              "lamejs",
+              "MP3 encoder used when you export the audio as MP3",
+              "LGPL-3.0"
             ],
             "status": "working",
-            "recordKey": "piper",
+            "recordKey": "lamejs",
             "evidenceRefs": [
               "ev_006"
             ],
             "observedAt": "2026-12-08",
-            "sourceUrl": "https://github.com/rhasspy/piper"
+            "sourceUrl": "https://github.com/breezystack/lamejs"
           }
         ],
         "lastCheckedAt": "2026-12-08"

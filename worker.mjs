@@ -110,10 +110,67 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// ── The site's own API ─────────────────────────────────────────────────────
+// One route: the contact form on /contact/ posts a message here and the
+// Worker keeps it in its D1 table. No captcha, no account, no third party.
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function jsonResponse(payload, status) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+  });
+}
+
+async function handleContact(request, env) {
+  if (request.method !== "POST") {
+    return jsonResponse({ ok: false, error: "method_not_allowed" }, 405);
+  }
+  let body;
+  try {
+    const type = request.headers.get("content-type") ?? "";
+    if (type.includes("application/json")) {
+      body = await request.json();
+    } else {
+      body = Object.fromEntries((await request.formData()).entries());
+    }
+  } catch {
+    return jsonResponse({ ok: false, error: "bad_request" }, 400);
+  }
+  const name = String(body?.name ?? "").trim().slice(0, 200);
+  const email = String(body?.email ?? "").trim().slice(0, 200);
+  const message = String(body?.message ?? "").trim().slice(0, 8000);
+  const path = String(body?.path ?? "").trim().slice(0, 200) || "/contact/";
+  if (!message) return jsonResponse({ ok: false, error: "empty_message" }, 400);
+  if (!EMAIL_PATTERN.test(email)) return jsonResponse({ ok: false, error: "invalid_email" }, 400);
+  if (!env.DB) {
+    console.error("contact-storage-missing: the DB binding is not on this Worker");
+    return jsonResponse({ ok: false, error: "storage_unavailable" }, 503);
+  }
+  // The id the owner's inbox expects: "msg_" and 16 lowercase hex characters.
+  const id = `msg_${crypto.randomUUID().replace(/-/g, "").slice(0, 16)}`;
+  const payload = JSON.stringify({ name, email, message });
+  try {
+    await env.DB.prepare(
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)",
+    ).bind(id, path, payload, new Date().toISOString()).run();
+  } catch (error) {
+    console.error(`contact-store-failed: ${error?.message ?? error}`);
+    return jsonResponse({ ok: false, error: "storage_unavailable" }, 500);
+  }
+  return jsonResponse({ ok: true, id }, 200);
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const pathname = new URL(request.url).pathname;
+    if (pathname === "/api/contact" || pathname === "/api/_site/contact") {
+      const response = await handleContact(request, env);
+      if (env.SHIPSITE_ENVIRONMENT === "preview") response.headers.set("X-Robots-Tag", "noindex, nofollow");
+      return response;
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

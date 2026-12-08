@@ -27,8 +27,8 @@ export function SiteHeader({ config, path, t }: { config: SiteConfig; path: stri
     const items = group.items ?? group.links ?? [];
     return items.length ? [{ label: group.label, items }] : [];
   });
-  const more: NavLink[] = ((config.navMore ?? []) as NavLink[]) ?? [];
-  const allLinks = [...nav, ...groups.flatMap((group) => group.items), ...more];
+  const more: NavLink[] = (config.navMore ?? []) as NavLink[];
+  const allLinks: NavLink[] = [...nav, ...groups.flatMap((group) => group.items ?? []), ...more];
   return (
     <header className="site-header" data-chrome="site">
       <div className="site-header-row ss-container">

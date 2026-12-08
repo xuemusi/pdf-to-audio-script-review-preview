@@ -26,7 +26,7 @@
         },
         {
           "title": "On your device",
-          "body": "The speech is produced by your own operating system and the audio is encoded in your browser, so both stay local."
+          "body": "The page's own speech engine runs inside the tab and the audio file is encoded there too, so the document and the audio never leave your device."
         }
       ]
     },
@@ -56,7 +56,7 @@
       "items": [
         {
           "title": "Browser features",
-          "body": "Reading a PDF and turning text into speech are done by your own browser and operating system, not by a server on the site's side."
+          "body": "Reading a PDF and turning text into speech are done by code running in your own browser, not by a server on the site's side."
         },
         {
           "title": "Loaded libraries",
@@ -74,6 +74,11 @@
           "body": "There is no profile to delete, because no profile is created. Your document and your message are the only two things the site ever holds."
         }
       ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

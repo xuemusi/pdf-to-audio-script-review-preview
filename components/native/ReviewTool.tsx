@@ -619,7 +619,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
               {!playing ? (
                 <button
                   type="button"
-                  className="btn btn-primary"
+                  className="btn btn-secondary"
                   data-play
                   onClick={() => void playFrom(0)}
                   disabled={kept.length === 0}
@@ -627,7 +627,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
                   {t.playButton}
                 </button>
               ) : (
-                <button type="button" className="btn btn-primary" data-play onClick={() => void togglePause()}>
+                <button type="button" className="btn btn-secondary" data-play onClick={() => void togglePause()}>
                   {paused ? t.resumeButton : t.pauseButton}
                 </button>
               )}

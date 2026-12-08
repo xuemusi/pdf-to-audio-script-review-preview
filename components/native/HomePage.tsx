@@ -1,13 +1,15 @@
 import ReviewTool from "./ReviewTool";
 import {
   Band,
-  FaqList,
   PageFrame,
   SectionList,
   contentOf,
   splitSentences,
   type PvContent,
+  FaqSection,
+  splitFaqSection,
 } from "./PageShell";
+import { HERO_FIGURE } from "./section-media";
 import { uiStringsFor } from "../../lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
 
@@ -20,6 +22,7 @@ import type { NativeRouteProps } from "./registry";
  */
 export default function HomePage({ content, config, route }: NativeRouteProps) {
   const copy = contentOf(content) as PvContent & { tool?: { focus?: "review" | "listen" | "export" } };
+  const { sections: pageSections, faqSection } = splitFaqSection(copy.sections ?? []);
   const t = uiStringsFor(config?.language ?? "en");
   const sentences = splitSentences(copy.heroText ?? "");
   const first = sentences[0] ?? "";
@@ -27,7 +30,7 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
 
   return (
     <PageFrame config={config} path={route.path}>
-      <Band h1={copy.h1 ?? "PDF to Audio"} lede={first} ctas={copy.ctas} />
+      <Band h1={copy.h1 ?? "PDF to Audio"} lede={first} ctas={copy.ctas} figure={HERO_FIGURE} />
 
       <div className="pv-tool-zone">
         <div className="pv-tool-card">
@@ -40,13 +43,13 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
         ) : null}
       </div>
 
-      <SectionList sections={copy.sections ?? []} />
-      {copy.faq ? <FaqList faq={copy.faq} /> : null}
+      <SectionList sections={pageSections} />
+      <FaqSection section={faqSection} faq={copy.faq ?? []} />
 
       <div className="pv-section pv-back-zone">
         <div className="pv-section-inner">
           <a className="pv-back" href="#review-tool">
-            {t.toolJumpLink}
+            {t.toolPrimaryReady}
           </a>
         </div>
       </div>

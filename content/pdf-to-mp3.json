@@ -23,7 +23,7 @@
       "items": [
         {
           "title": "Where the work happens",
-          "body": "The PDF is opened and read inside the page, on your own computer. Nothing is uploaded, the free version needs no account and no sign-in, and the text comes from [Mozilla's open-source PDF reader](https://github.com/mozilla/pdf.js), which runs in your browser."
+          "body": "The PDF is opened and read inside the page, on your own computer. Nothing is uploaded, the tool needs no account and no sign-in, and the text comes from [Mozilla's open-source PDF reader](https://github.com/mozilla/pdf.js), which runs in your browser."
         },
         {
           "title": "The format you get",
@@ -35,7 +35,7 @@
         },
         {
           "title": "What it costs",
-          "body": "Nothing. The free version does the whole job, from opening the file to downloading the audio."
+          "body": "Nothing. The tool does the whole job, from opening the file to downloading the audio."
         }
       ]
     },
@@ -72,8 +72,8 @@
     },
     {
       "id": "limits",
-      "title": "Where the free version falls short",
-      "body": "The free version works on text-based PDFs and gives you less than a hosted converter in a few known places. These are the cases where the output or the scope falls short.",
+      "title": "Where the tool falls short",
+      "body": "The tool works on text-based PDFs and gives you less than a hosted converter in a few known places. These are the cases where the output or the scope falls short.",
       "items": [
         {
           "title": "No custom voices",

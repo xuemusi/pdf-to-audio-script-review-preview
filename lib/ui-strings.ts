@@ -34,7 +34,7 @@ const primary = {
   toolTextClear: "Clear the pasted text",
   toolPrimaryMissing: "Add a PDF to review",
   toolPrimaryReady: "Review this document",
-  toolJumpLink: "Jump to the tool",
+  toolJumpLink: "Review this document",
   toolPrimaryWorking: "Reading the document",
   toolExampleNote: "No file at hand?",
   toolExampleDocument: "Try the sample document",

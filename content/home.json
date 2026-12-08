@@ -27,7 +27,7 @@
         },
         {
           "title": "Running heads are flagged, not dropped",
-          "body": "A header line repeated across pages, page numbers and footnotes are marked for you, and you decide which to keep or remove."
+          "body": "Every one of them is a suggestion rather than a deletion: the line stays in the list until you remove it yourself."
         },
         {
           "title": "Reading order is yours to set",
@@ -45,7 +45,32 @@
           "title": "Big files take a moment",
           "body": "Splitting a large document takes a while in the browser, and the page stays usable while the paragraph list builds."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The lines the review marks in your document",
+        "columns": [
+          "Line",
+          "What it is",
+          "What you decide"
+        ],
+        "rows": [
+          [
+            "Running heads",
+            "The same line repeated at the top of every page",
+            "Accept it once, or remove the repeats"
+          ],
+          [
+            "Page numbers",
+            "A number on its own, at the top or the foot of the page",
+            "Remove it, so no number is read aloud"
+          ],
+          [
+            "Footnotes",
+            "Small print at the foot of the page",
+            "Keep it when the note is part of what you want read"
+          ]
+        ]
+      }
     },
     {
       "id": "privacy",
@@ -107,8 +132,8 @@
       "answer": "MP3 when the browser has an MP3 encoder available, and WAV when it does not. The export control names the format it will give you before you save, so you always know which file you are keeping."
     },
     {
-      "question": "Do I need an account or a paid plan?",
-      "answer": "No. There is no account to create, no plan and no checkout on this site. Nothing needs registering for and nothing needs subscribing to."
+      "question": "Does anything here cost money?",
+      "answer": "No. Everything on this site is free and open: there is nothing to register for and nothing to buy. You open the page, drop in a PDF, and it works."
     }
   ],
   "schema": {

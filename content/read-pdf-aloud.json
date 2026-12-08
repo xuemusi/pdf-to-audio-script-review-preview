@@ -54,7 +54,7 @@
         },
         {
           "title": "Play the reviewed list",
-          "body": "Press play and the paragraphs are spoken one after another, in one voice. The paragraph being read is marked on screen, so you can follow it in the original file as it goes. Pause, resume or move to another paragraph whenever you want; listening does not change the list."
+          "body": "Press play and the paragraphs are spoken in one voice, in the order you left them. The paragraph being read is marked on screen, so you can follow it in the original file as it goes. Pause, resume or move to another paragraph whenever you want; listening does not change the list."
         },
         {
           "title": "Check the marks against the original",
@@ -62,7 +62,7 @@
         },
         {
           "title": "Save the audio",
-          "body": "When the list reads the way you want, save it as an audio file from the same page. The [PDF to MP3 page](/pdf-to-mp3/) covers the export step in detail."
+          "body": "When the list reads the way you want, take the audio of it from the same page. The [PDF to MP3 page](/pdf-to-mp3/) covers the export step in detail."
         }
       ],
       "table": {

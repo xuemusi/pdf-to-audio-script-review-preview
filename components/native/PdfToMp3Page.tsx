@@ -1,12 +1,13 @@
 import ReviewTool from "./ReviewTool";
 import {
   Band,
-  FaqList,
   PageFrame,
   SectionList,
   contentOf,
   splitSentences,
   type PvContent,
+  FaqSection,
+  splitFaqSection,
 } from "./PageShell";
 import { uiStringsFor } from "../../lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
@@ -18,6 +19,7 @@ import type { NativeRouteProps } from "./registry";
  */
 export default function PdfToMp3Page({ content, config, route }: NativeRouteProps) {
   const copy = contentOf(content) as PvContent & { tool?: { focus?: "review" | "listen" | "export" } };
+  const { sections: pageSections, faqSection } = splitFaqSection(copy.sections ?? []);
   const t = uiStringsFor(config?.language ?? "en");
   const sentences = splitSentences(copy.heroText ?? "");
   const first = sentences[0] ?? "";
@@ -38,13 +40,13 @@ export default function PdfToMp3Page({ content, config, route }: NativeRouteProp
         ) : null}
       </div>
 
-      <SectionList sections={copy.sections ?? []} />
-      {copy.faq ? <FaqList faq={copy.faq} /> : null}
+      <SectionList sections={pageSections} />
+      <FaqSection section={faqSection} faq={copy.faq ?? []} />
 
       <div className="pv-section pv-back-zone">
         <div className="pv-section-inner">
           <a className="pv-back" href="#export-tool">
-            {t.toolJumpLink}
+            Export this PDF as audio
           </a>
         </div>
       </div>

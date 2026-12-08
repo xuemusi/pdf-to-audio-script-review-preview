@@ -44,7 +44,7 @@ export default function PdfToMp3Page({ content, config, route }: NativeRouteProp
       <div className="pv-section pv-back-zone">
         <div className="pv-section-inner">
           <a className="pv-back" href="#export-tool">
-            {t.toolPrimaryReady}
+            {t.toolJumpLink}
           </a>
         </div>
       </div>

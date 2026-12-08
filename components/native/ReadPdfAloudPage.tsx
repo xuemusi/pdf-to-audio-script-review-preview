@@ -44,7 +44,7 @@ export default function ReadPdfAloudPage({ content, config, route }: NativeRoute
       <div className="pv-section pv-back-zone">
         <div className="pv-section-inner">
           <a className="pv-back" href="#listen-tool">
-            {t.toolPrimaryReady}
+            {t.toolJumpLink}
           </a>
         </div>
       </div>

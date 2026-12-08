@@ -80,6 +80,7 @@
   margin: -64px auto 0;
   padding: 0 24px;
   position: relative;
+  z-index: 5;
 }
 .pv-tool-card {
   background: #ffffff;
@@ -87,6 +88,15 @@
   padding: 28px;
   border: 1px solid #dbe3e5;
   box-shadow: 0 12px 28px rgba(14, 42, 50, 0.10);
+  scroll-margin-top: 120px;
+}
+/* The start button is pressed by a visitor and by the acceptance run: keep
+ * it clear of the sticky header when either scrolls it into view. */
+[data-tool-primary] {
+  scroll-margin-top: 120px;
+}
+html {
+  scroll-padding-top: 120px;
 }
 
 .pv-under-tool {

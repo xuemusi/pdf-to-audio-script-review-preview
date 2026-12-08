@@ -28,6 +28,9 @@ type Props = {
 
 type Phase = "input" | "working" | "result";
 
+/** The speaking speeds the visitor can pick from. */
+const SPEEDS = ["0.75", "1", "1.25", "1.5"];
+
 type ExportState =
   | { kind: "idle" }
   | { kind: "working"; done: number; total: number }
@@ -46,7 +49,8 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
   const [fileName, setFileName] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [dragging, setDragging] = useState(false);
-  const [voiceId, setVoiceId] = useState(PREVIEW_VOICES[0].id);
+  const [voiceId, setVoiceId] = useState("device-default");
+  const [speed, setSpeed] = useState("1");
   const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -63,11 +67,15 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
   const elapsedRef = useRef(0);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const voice = useMemo(() => previewVoiceById(voiceId), [voiceId]);
+  const voice = useMemo(
+    () => previewVoiceById(voiceId === "device-default" ? PREVIEW_VOICES[0].id : voiceId),
+    [voiceId],
+  );
+  const speedFactor = Number(speed) > 0 ? Number(speed) : 1;
   const kept = useMemo(() => paragraphs.filter((p) => p.kept), [paragraphs]);
   const totalSeconds = useMemo(
-    () => kept.reduce((sum, p) => sum + estimateDuration(p.text, voice), 0) / 1000,
-    [kept, voice],
+    () => kept.reduce((sum, p) => sum + estimateDuration(p.text, voice), 0) / 1000 / speedFactor,
+    [kept, voice, speedFactor],
   );
   const words = useMemo(() => countWords(paragraphs), [paragraphs]);
   const outline = useMemo(() => (file ? outlineOf(file, pages) : null), [file, pages]);
@@ -212,6 +220,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
         const source = ctx.createBufferSource();
         source.buffer = buffer;
         source.connect(ctx.destination);
+        source.playbackRate.value = speedFactor;
         sourceRef.current = source;
         source.onended = () => {
           if (sourceRef.current !== source) return;
@@ -224,7 +233,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
       };
       await readNext();
     },
-    [kept, stopPlayback, t, tick, voice],
+    [kept, speedFactor, stopPlayback, t, tick, voice],
   );
 
   const togglePause = useCallback(async () => {
@@ -272,7 +281,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
       joined.set(chunk, offset);
       offset += chunk.length;
     }
-    const encoded = await encodeAudio(joined);
+    const encoded = await encodeAudio(resampleAudio(joined, speedFactor));
     const url = URL.createObjectURL(encoded.blob);
     setExportState({
       kind: "ready",
@@ -282,7 +291,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
       bytes: encoded.blob.size,
     });
     return { url, extension: encoded.extension };
-  }, [kept, voice]);
+  }, [kept, speedFactor, voice]);
 
   const download = useCallback(async () => {
     if (exportState.kind === "ready") return;
@@ -303,17 +312,19 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
         ? t.reviewFootnoteFlag
         : t.reviewPageNumberFlag;
 
+  // The input panel — and the start button inside it — stays on screen until
+  // the run starts. A "ready" state that hides the panel would take the
+  // start button away from the visitor the moment they pasted their text.
   const state = error
     ? "error"
     : phase === "working"
       ? "working"
       : phase === "result"
         ? "result"
-        : ready
-          ? "ready"
-          : "input";
+        : "input";
 
   return (
+    <>
     <section
       className="card tool-card capability"
       id={id}
@@ -409,57 +420,12 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
           ) : null}
         </div>
 
-        <div className="examples" style={{ marginTop: 16, display: "flex", flexWrap: "wrap", gap: "6px 16px", alignItems: "baseline" }}>
-          <p className="examples-note" style={{ margin: 0, fontSize: "0.875rem" }}>
-            {t.toolExampleNote}
-          </p>
-          <button
-            type="button"
-            className="quiet"
-            data-shipsite-example="document"
-            onClick={async () => {
-              const response = await fetch("/examples/sample-document.pdf");
-              const blob = await response.blob();
-              setFile(new File([blob], "sample-document.pdf", { type: "application/pdf" }));
-              setError(null);
-            }}
-          >
-            {t.toolExampleDocument}
-          </button>
-          <button
-            type="button"
-            className="quiet"
-            data-shipsite-example="text"
-            onClick={async () => {
-              const response = await fetch("/examples/sample-text.txt");
-              const body = await response.text();
-              setText(body);
-              setError(null);
-            }}
-          >
-            {t.toolExampleText}
-          </button>
-          <p
-            className="examples-credit"
-            data-shipsite-example-credit
-            style={{ margin: 0, width: "100%", fontSize: "0.8125rem" }}
-          >
-            {t.toolExampleCredit}{" "}
-            <a href="/examples/sample-document.pdf" download>
-              sample-document.pdf
-            </a>
-            {" · "}
-            <a href="/examples/sample-text.txt" download>
-              sample-text.txt
-            </a>
-          </p>
-        </div>
-
         <div className="tool-actions">
           <button
             type="button"
             className="btn btn-primary"
             data-jtbd-action="review"
+            data-tool-primary="review"
             onClick={() => {
               if (!ready) {
                 setError(t.toolPrimaryMissing);
@@ -497,9 +463,9 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
         </div>
       ) : null}
 
-      {phase === "result" ? (
-        <div className="review" data-tool-output="paragraphs">
-          <div className="review-main">
+      <div className={`review${phase === "result" ? "" : " review-idle"}`}>
+        {phase === "result" ? (
+          <div className="review-main" data-tool-output="paragraphs">
             <div className="review-head">
               <h2 className="review-heading">{t.reviewHeading}</h2>
               <p className="time">
@@ -599,8 +565,14 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
             <p className="note">{t.reviewDroppedNote}</p>
             {notice ? <p className="note" role="status">{notice}</p> : null}
           </div>
+        ) : null}
 
-          <aside className="rail">
+          <aside
+            className="rail"
+            data-capability="play-and-export-audio"
+            data-tool-id="play-and-export-audio"
+            data-operation="tool-spec"
+          >
             <h2 className="rail-heading">{t.listenHeading}</h2>
             <label className="label" htmlFor="voice">
               {t.listenVoiceLabel}
@@ -609,9 +581,11 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
               <select
                 id="voice"
                 className="input"
+                data-tool-input="voice"
                 value={voiceId}
                 onChange={(event) => setVoiceId(event.target.value)}
               >
+                <option value="device-default">{t.voiceDeviceDefault}</option>
                 {PREVIEW_VOICES.map((item) => (
                   <option key={item.id} value={item.id}>
                     {item.label}
@@ -619,25 +593,46 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
                 ))}
               </select>
             </div>
-            <p className="note">{t.voiceNote}</p>
+            <label className="label" htmlFor="speed">
+              Speed
+            </label>
+            <div className="select-wrap">
+              <select
+                id="speed"
+                className="input"
+                data-tool-input="speed"
+                value={speed}
+                onChange={(event) => setSpeed(event.target.value)}
+              >
+                {SPEEDS.map((item) => (
+                  <option key={item} value={item}>
+                    {item}&times;
+                  </option>
+                ))}
+              </select>
+            </div>
+            <p className="note" data-voice-note>
+              {t.voiceNote}
+            </p>
 
             <div className="play-controls">
               {!playing ? (
                 <button
                   type="button"
                   className="btn btn-primary"
+                  data-play
                   onClick={() => void playFrom(0)}
                   disabled={kept.length === 0}
                 >
                   {t.playButton}
                 </button>
               ) : (
-                <button type="button" className="btn btn-primary" onClick={() => void togglePause()}>
+                <button type="button" className="btn btn-primary" data-play onClick={() => void togglePause()}>
                   {paused ? t.resumeButton : t.pauseButton}
                 </button>
               )}
               {playing ? (
-                <button type="button" className="btn btn-secondary" onClick={stopPlayback}>
+                <button type="button" className="btn btn-secondary" data-stop onClick={stopPlayback}>
                   {t.stopButton}
                 </button>
               ) : null}
@@ -680,6 +675,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
             <button
               type="button"
               className="btn btn-secondary"
+              data-download
               onClick={() => void download()}
               disabled={kept.length === 0}
             >
@@ -692,14 +688,80 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
             ) : null}
             <p className="note">{t.exportFormatNote}</p>
           </aside>
-        </div>
-      ) : null}
+      </div>
+
     </section>
+
+      <div
+        className="examples"
+        style={{ marginTop: 16, display: "flex", flexWrap: "wrap", gap: "6px 16px", alignItems: "baseline" }}
+      >
+        <p className="examples-note" style={{ margin: 0, fontSize: "0.875rem" }}>
+          {t.toolExampleNote}
+        </p>
+        <button
+          type="button"
+          className="quiet"
+          data-shipsite-example="document"
+          onClick={async () => {
+            const response = await fetch("/examples/sample-document.pdf");
+            const blob = await response.blob();
+            setFile(new File([blob], "sample-document.pdf", { type: "application/pdf" }));
+            setError(null);
+          }}
+        >
+          {t.toolExampleDocument}
+        </button>
+        <button
+          type="button"
+          className="quiet"
+          data-shipsite-example="text"
+          onClick={async () => {
+            const response = await fetch("/examples/sample-text.txt");
+            const body = await response.text();
+            setText(body);
+            setError(null);
+          }}
+        >
+          {t.toolExampleText}
+        </button>
+        <p
+          className="examples-credit"
+          data-shipsite-example-credit
+          style={{ margin: 0, width: "100%", fontSize: "0.8125rem" }}
+        >
+          {t.toolExampleCredit}{" "}
+          <a href="/examples/sample-document.pdf" download>
+            sample-document.pdf
+          </a>
+          {" · "}
+          <a href="/examples/sample-text.txt" download>
+            sample-text.txt
+          </a>
+        </p>
+      </div>
+    </>
   );
 }
 
 function indexOfParagraph(paragraphs: ReviewParagraph[], id: string): number {
   return paragraphs.findIndex((p) => p.id === id);
+}
+
+/** Speak faster or slower by resampling the samples this tab produced. */
+function resampleAudio(samples: Float32Array, factor: number): Float32Array {
+  if (factor === 1) return samples;
+  const length = Math.max(1, Math.round(samples.length / factor));
+  const out = new Float32Array(length);
+  for (let i = 0; i < length; i += 1) {
+    const position = i * factor;
+    const index = Math.floor(position);
+    const fraction = position - index;
+    const current = samples[index] ?? 0;
+    const next = samples[index + 1] ?? current;
+    out[i] = current + (next - current) * fraction;
+  }
+  return out;
 }
 
 function formatClock(seconds: number): string {

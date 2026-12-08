@@ -85,13 +85,19 @@ export const pageStyles = `
   margin: -64px auto 0;
   padding: 0 24px;
   position: relative;
+  z-index: 5;
 }
 .pv-tool-card {
+  scroll-margin-top: 96px;
   background: #ffffff;
   border-radius: 16px;
   padding: 28px;
   border: 1px solid #dbe3e5;
   box-shadow: 0 12px 28px rgba(14, 42, 50, 0.10);
+}
+
+[data-tool-primary] {
+  scroll-margin-top: 96px;
 }
 
 .pv-under-tool {

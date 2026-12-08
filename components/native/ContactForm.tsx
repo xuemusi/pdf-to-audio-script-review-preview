@@ -57,7 +57,15 @@ export default function ContactForm({ t }: Props) {
   };
 
   return (
-    <form className="contact-form" data-shipsite-contact onSubmit={send} noValidate>
+    <form
+      className="contact-form"
+      data-shipsite-contact
+      data-capability="contact-message"
+      data-tool-id="contact-message"
+      data-operation="tool-spec"
+      onSubmit={send}
+      noValidate
+    >
       <div className="contact-row">
         <label className="label" htmlFor="contact-name">
           {t.contactNameLabel}
@@ -95,7 +103,12 @@ export default function ContactForm({ t }: Props) {
         />
       </div>
       <div className="contact-actions">
-        <button type="submit" className="btn btn-primary" aria-busy={status === "sending"}>
+        <button
+          type="submit"
+          className="btn btn-primary"
+          data-jtbd-action="contact"
+          aria-busy={status === "sending"}
+        >
           {status === "sending" ? t.contactSending : t.contactSubmit}
         </button>
       </div>

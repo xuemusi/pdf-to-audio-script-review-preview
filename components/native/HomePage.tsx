@@ -46,7 +46,7 @@ export default function HomePage({ content, config, route }: NativeRouteProps) {
       <div className="pv-section pv-back-zone">
         <div className="pv-section-inner">
           <a className="pv-back" href="#review-tool">
-            {t.toolPrimaryReady}
+            {t.toolJumpLink}
           </a>
         </div>
       </div>

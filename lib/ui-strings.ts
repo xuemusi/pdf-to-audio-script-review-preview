@@ -34,6 +34,7 @@ const primary = {
   toolTextClear: "Clear the pasted text",
   toolPrimaryMissing: "Add a PDF to review",
   toolPrimaryReady: "Review this document",
+  toolJumpLink: "Jump to the tool",
   toolPrimaryWorking: "Reading the document",
   toolExampleNote: "No file at hand?",
   toolExampleDocument: "Try the sample document",
@@ -79,6 +80,7 @@ const primary = {
   errorDismiss: "Dismiss this message",
 
   // ── The listening state ────────────────────────────────────────────────
+  voiceDeviceDefault: "Device default",
   voiceNote: "Read with the voices installed on this device — the device's own voices, not a cloud voice.",
   playButton: "Play kept paragraphs",
   pauseButton: "Pause",

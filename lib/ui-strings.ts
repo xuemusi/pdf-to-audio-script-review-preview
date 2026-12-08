@@ -35,6 +35,11 @@ const primary = {
   toolPrimaryMissing: "Add a PDF to review",
   toolPrimaryReady: "Review this document",
   toolPrimaryWorking: "Reading the document",
+  toolExampleNote: "No file at hand?",
+  toolExampleDocument: "Try the sample document",
+  toolExampleText: "Try the sample text",
+  toolExampleCredit:
+    "Both samples are ours, released as CC0: the sample script and a PDF laid out from it.",
   toolCancel: "Stop",
 
   // ── The script review tool: stages and progress ────────────────────────

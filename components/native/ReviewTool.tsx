@@ -303,10 +303,25 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
         ? t.reviewFootnoteFlag
         : t.reviewPageNumberFlag;
 
-  const state = phase === "working" ? "working" : phase === "result" ? "result" : ready ? "ready" : "input";
+  const state = error
+    ? "error"
+    : phase === "working"
+      ? "working"
+      : phase === "result"
+        ? "result"
+        : ready
+          ? "ready"
+          : "input";
 
   return (
-    <section className="card tool-card" id={id} data-tool-id="pdf-script-review" data-state={state}>
+    <section
+      className="card tool-card capability"
+      id={id}
+      data-capability="pdf-script-review"
+      data-operation="tool-spec"
+      data-tool-id="pdf-script-review"
+      data-state={state}
+    >
       <div className="inputstate">
         <div
           className={`dropzone${dragging ? " is-dragging" : ""}`}
@@ -336,6 +351,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
           <input
             ref={fileInputRef}
             id="file"
+            data-tool-input="document"
             type="file"
             accept="application/pdf,.pdf"
             className="file-input"
@@ -370,6 +386,8 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
           </label>
           <textarea
             id="paste"
+            data-tool-input="text"
+            data-text-input="text"
             className="input"
             value={text}
             placeholder={t.toolTextPlaceholder}
@@ -391,11 +409,57 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
           ) : null}
         </div>
 
+        <div className="examples" style={{ marginTop: 16, display: "flex", flexWrap: "wrap", gap: "6px 16px", alignItems: "baseline" }}>
+          <p className="examples-note" style={{ margin: 0, fontSize: "0.875rem" }}>
+            {t.toolExampleNote}
+          </p>
+          <button
+            type="button"
+            className="quiet"
+            data-shipsite-example="document"
+            onClick={async () => {
+              const response = await fetch("/examples/sample-document.pdf");
+              const blob = await response.blob();
+              setFile(new File([blob], "sample-document.pdf", { type: "application/pdf" }));
+              setError(null);
+            }}
+          >
+            {t.toolExampleDocument}
+          </button>
+          <button
+            type="button"
+            className="quiet"
+            data-shipsite-example="text"
+            onClick={async () => {
+              const response = await fetch("/examples/sample-text.txt");
+              const body = await response.text();
+              setText(body);
+              setError(null);
+            }}
+          >
+            {t.toolExampleText}
+          </button>
+          <p
+            className="examples-credit"
+            data-shipsite-example-credit
+            style={{ margin: 0, width: "100%", fontSize: "0.8125rem" }}
+          >
+            {t.toolExampleCredit}{" "}
+            <a href="/examples/sample-document.pdf" download>
+              sample-document.pdf
+            </a>
+            {" · "}
+            <a href="/examples/sample-text.txt" download>
+              sample-text.txt
+            </a>
+          </p>
+        </div>
+
         <div className="tool-actions">
           <button
             type="button"
             className="btn btn-primary"
-            aria-disabled={ready ? undefined : "true"}
+            data-jtbd-action="review"
             onClick={() => {
               if (!ready) {
                 setError(t.toolPrimaryMissing);
@@ -404,11 +468,11 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
               void run();
             }}
           >
-            {ready ? t.toolPrimaryReady : t.toolPrimaryMissing}
+            {t.toolPrimaryReady}
           </button>
         </div>
         {error ? (
-          <p className="tool-error" role="alert">
+          <p className="tool-error" data-tool-output="error" role="alert">
             {error}
           </p>
         ) : null}
@@ -434,7 +498,7 @@ export default function ReviewTool({ t, focus = "review", id }: Props) {
       ) : null}
 
       {phase === "result" ? (
-        <div className="review">
+        <div className="review" data-tool-output="paragraphs">
           <div className="review-main">
             <div className="review-head">
               <h2 className="review-heading">{t.reviewHeading}</h2>

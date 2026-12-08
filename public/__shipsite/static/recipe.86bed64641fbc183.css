@@ -46,7 +46,7 @@ select.input{appearance:none;padding-right:36px}
 .btn-primary{background:var(--accent);color:#fff}
 .btn-primary:hover{background:var(--accent-hover)}
 .btn-primary:active{background:var(--accent-deep)}
-.btn-primary[aria-disabled=true]{background:var(--notready);color:var(--text);cursor:not-allowed}
+
 .btn-secondary{background:var(--surface);color:var(--accent);border:2px solid var(--accent)}
 .btn-secondary:hover{background:#E3EEF1}
 .btn-secondary:active{background:#DCE8EB}

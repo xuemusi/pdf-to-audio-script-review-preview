@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What this page does for you",
-      "body": "Reading a PDF aloud is two jobs: getting the text out in the order a reader expects, and speaking it. This page does both, in one place, on a document you can still change.",
+      "body": "Reading a PDF aloud is two jobs: getting the text out in the order a reader expects, and speaking it. This page does both, in one place, on a document you can still change. [How the conversion works](/how-it-works/) explains what happens between opening the file and hearing the first paragraph.",
       "items": [
         {
           "title": "The file stays on your device",

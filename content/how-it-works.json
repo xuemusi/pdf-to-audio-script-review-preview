@@ -1,0 +1,83 @@
+{
+  "title": "How PDF to Audio Works: Text Extraction & Speech",
+  "description": "How PDF to audio conversion works: your PDF's text layer is extracted, cleaned and read aloud by browser speech synthesis — locally, with no upload.",
+  "h1": "How PDF to Audio Conversion Works",
+  "heroText": "A PDF becomes audio here in three moves: the file's text layer is extracted in your browser, the paragraphs are cleaned and ordered with their source pages kept, and your browser's own speech synthesis reads them aloud. Everything happens on your device — no upload, no account, nothing sent anywhere.",
+  "ctas": [
+    {
+      "label": "Open the tool and try it",
+      "href": "/read-pdf-aloud/",
+      "primary": true
+    },
+    {
+      "label": "See the PDF to MP3 export",
+      "href": "/pdf-to-mp3/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pipeline",
+      "title": "The pipeline, step by step",
+      "body": "From choosing a file to hearing it, four stages run inside the same browser tab. Each one is visible, so you can see what the tool did to your document before a word is spoken.",
+      "items": [
+        {
+          "title": "Extraction with pdf.js",
+          "body": "The file is opened where it sits on your device and its text is pulled out in the browser using pdf.js, the same library Firefox uses to display PDFs. The tool reads the characters the file actually stores — no server touches the document at this or any later stage."
+        },
+        {
+          "title": "Paragraph splitting with page attribution",
+          "body": "The raw text is split into paragraphs in the reading order a reader expects, and each paragraph keeps the page number it came from. When you want to check a line against the original, the attribution takes you straight back to that page."
+        },
+        {
+          "title": "Junk detection that flags, not drops",
+          "body": "Running heads, page numbers and footnote flags are marked as suggestions, and each mark waits for your decision. Nothing is removed silently: the [review step in the tool](/read-pdf-aloud/) is where you accept or reject every mark before playback."
+        },
+        {
+          "title": "Playback with highlighting",
+          "body": "Your browser's speech synthesis reads the paragraphs you kept, in the order you left them, and the paragraph being spoken is highlighted on screen so you can follow along. The same reviewed list is what the [PDF to MP3 export](/pdf-to-mp3/) turns into an audio file."
+        }
+      ]
+    },
+    {
+      "id": "what-it-is",
+      "title": "What this tool is",
+      "body": "This is a free browser tool for people who review a script or document first and listen second. It runs on the voices your system already has, through the Web Speech API — the speech engine built into your browser. There are no accounts, no uploads, and nothing leaves the browser."
+    },
+    {
+      "id": "text-layer",
+      "title": "The one honest limit: your PDF needs a text layer",
+      "body": "A text layer is the invisible machine-readable text stored inside a PDF alongside the page images. Documents saved from a word processor have one; pages photographed or scanned as pictures have none. The tool reads the text layer, not the pictures, and there is no OCR running on your device — so a scan with no text layer yields no text.",
+      "items": [
+        {
+          "title": "How to check for a text layer",
+          "body": "Open the PDF in any viewer and try to select a sentence with your cursor. If the words highlight, a text layer is there and the tool can read it. If you can only drag a selection box over the page as if it were an image, the file holds no text to extract."
+        }
+      ]
+    },
+    {
+      "id": "scans",
+      "title": "If your PDF is a scan",
+      "body": "The tool cannot read a scanned file, and pretending otherwise would waste your time. Instead, look for a text-based version of the same document: publishers often offer one, and the original file the scan was made from almost always has one. Open that version in the tool and you are back on track."
+    },
+    {
+      "id": "privacy",
+      "title": "Why local processing is not just a policy promise",
+      "body": "Most tools keep your document private by promising not to look at it after you upload it. This tool has nothing to promise: the file is parsed, reviewed and spoken entirely on your device, so there is nothing to upload, nothing stored on a server, and no copy of your document anywhere but your own machine."
+    },
+    {
+      "id": "next",
+      "title": "Two things to do with it",
+      "body": "The pipeline ends at a reviewed, page-attributed list, and that list goes two places. [Read a PDF aloud](/read-pdf-aloud/) walks through listening in the browser, and [PDF to MP3](/pdf-to-mp3/) covers saving the same list as an audio file you keep."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I try the pipeline without a document of my own?",
+      "answer": "Yes. A sample document is included so you can watch the extraction, the marks and the highlighting run end to end before opening one of your own files."
+    },
+    {
+      "question": "What happens to my work when I close the tab?",
+      "answer": "The document and the paragraph list live in the tab you are working in. Reading projects can be saved in the browser so a long document keeps its place across sessions, but no server holds anything about your file."
+    }
+  ]
+}

@@ -183,6 +183,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/how-it-works/",
+      "contentKey": "how-it-works",
+      "role": "guide",
+      "title": "How PDF to Audio Works: Text Extraction & Speech",
+      "description": "How PDF to audio conversion works: your PDF's text layer is extracted, cleaned and read aloud by browser speech synthesis — locally, with no upload.",
+      "index": true,
+      "navLabel": "How it works",
+      "lastModified": "2026-12-09",
+      "canonical": "/how-it-works/"
     }
   ],
   "nav": [
@@ -202,6 +213,10 @@
         {
           "label": "PDF to MP3",
           "href": "/pdf-to-mp3/"
+        },
+        {
+          "label": "How it works",
+          "href": "/how-it-works/"
         }
       ]
     }

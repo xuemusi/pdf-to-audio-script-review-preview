@@ -47,6 +47,9 @@ export default function PdfToMp3Page({ content, config, route }: NativeRouteProp
         <div className="pv-section-inner">
           <a className="pv-back" href="#export-tool">
             Export this PDF as audio
+          </a>{" · "}
+          <a className="pv-back" href="/how-it-works/">
+            How the conversion works
           </a>
         </div>
       </div>

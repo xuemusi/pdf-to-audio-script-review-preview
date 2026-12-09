@@ -47,6 +47,9 @@ export default function ReadPdfAloudPage({ content, config, route }: NativeRoute
         <div className="pv-section-inner">
           <a className="pv-back" href="#listen-tool">
             Read this PDF aloud
+          </a>{" · "}
+          <a className="pv-back" href="/how-it-works/">
+            How the conversion works
           </a>
         </div>
       </div>
